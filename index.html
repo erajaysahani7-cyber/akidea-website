@@ -12,6 +12,9 @@
 <meta property="og:url" content="https://akidea.in/">
 <link rel="canonical" href="https://akidea.in/">
 <meta name="theme-color" content="#f8fbfe">
+<link rel="icon" type="image/jpeg" href="/logo.jpg">
+<link rel="apple-touch-icon" href="/logo.jpg">
+<meta property="og:image" content="https://akidea.in/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -42,17 +45,18 @@ section{padding:clamp(64px,9vw,110px) 0;border-top:1px solid var(--line)}
 <style>
 nav{position:sticky;top:0;z-index:10;background:rgba(248,251,254,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{font-family:"Inter Tight";font-weight:600;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight";font-weight:600;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.logo img{width:36px;height:36px;border-radius:8px;flex:none}
 .logo span{color:var(--rose)}
 .links{display:flex;gap:26px;font-size:15px}
 .links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
 nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 @media(max-width:1000px){.links{display:none}}
-@media(max-width:560px){.logo{font-size:15px}nav .btn{padding:0 14px}}
+@media(max-width:560px){.logo{font-size:15px;gap:8px}.logo img{width:30px;height:30px}nav .btn{padding:0 14px}}
 </style>
 <nav aria-label="Main">
   <div class="w">
-    <a class="logo" href="#top" aria-label="Akidea Engineering Solutions home">akidea<span>.</span>engineering<span>.</span>solutions</a>
+    <a class="logo" href="#top" aria-label="Akidea Engineering Solutions home"><img src="/logo.jpg" alt="" width="36" height="36">akidea<span>.</span>engineering<span>.</span>solutions</a>
     <div class="links"><a href="#services">Services</a><a href="#printing">3D printing</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
     <a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">WhatsApp</a>
   </div>
