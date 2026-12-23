@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DFM review | Akidea.in</title>
+<meta name="description" content="Upload a STEP or STL file and get a design for manufacturing review for injection molding, casting or sheet metal.">
+<link rel="icon" type="image/jpeg" href="/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8fbfe;--ink:#1d2b3c;--soft:#4f6176;--line:#d6e3f0;--act:#3f6fa3;--tint:#eaf2fb;--bad:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+nav{position:sticky;top:0;z-index:10;background:rgba(248,251,254,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo img{width:36px;height:36px;border-radius:8px;flex:none}.logo b{color:var(--act);font-weight:inherit}
+.links{display:flex;gap:26px;font-size:15px;white-space:nowrap}.links a{text-decoration:none;color:var(--soft)}.links a:hover,.links a[aria-current]{color:var(--ink)}
+.wa{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;background:var(--act);color:#fff;font-weight:600;font-size:14px;text-decoration:none}
+@media(max-width:1100px){.links{display:none}}
+@media(max-width:560px){.logo{font-size:15px;gap:8px}.logo img{width:30px;height:30px}.wa{padding:0 14px}}
+main{max-width:760px;margin:0 auto;padding:clamp(40px,6vw,72px) 20px 80px}
+h1{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;font-size:clamp(36px,6vw,56px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.lead{font-size:18px;color:var(--soft);margin:0 0 32px;max-width:58ch}
+fieldset{border:0;padding:0;margin:0 0 28px;min-width:0}
+legend,label.t{display:block;font-weight:600;padding:0;margin:0 0 8px}
+.opt{font-weight:400;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cards label{background:#fff;border:1px solid #a9bdd2;border-radius:14px;padding:14px;cursor:pointer;display:flex;gap:10px;align-items:center}
+.cards label:has(input:checked){border-color:var(--act);background:var(--tint);box-shadow:inset 0 0 0 1px var(--act)}
+.cards input{accent-color:var(--act);margin:0;flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;font:inherit;color:inherit;padding:10px 12px;border:1px solid #8ea3b8;border-radius:12px;background:#fff}
+input[type=file]{padding:18px 12px;border-style:dashed;background:var(--tint)}
+.help{font-size:14px;color:var(--soft);margin:6px 0 0}
+.check{display:flex;gap:10px;align-items:flex-start;margin:0 0 24px}.check input{margin-top:6px}
+button{font:inherit;font-weight:600;color:#fff;background:var(--act);border:0;border-radius:999px;min-height:48px;padding:0 26px;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #7db8de;outline-offset:2px}
+progress{width:100%;height:10px;margin-top:20px;accent-color:var(--act)}
+#msg{margin:12px 0 0}#msg.bad{color:var(--bad)}
+.trap{position:absolute;left:-9999px}
+[hidden]{display:none!important}
+@media(max-width:560px){.cards,.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="w">
+    <a class="logo" href="/" aria-label="Akidea Engineering Solutions home"><img src="/logo.jpg" alt="" width="36" height="36"><span>akidea<b>.</b>engineering<b>.</b>solutions</span></a>
+    <div class="links"><a href="/#services">Services</a><a href="/#printing">3D printing</a><a href="/dfm-review.html" aria-current="page">DFM review</a><a href="/#engage">How we work</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></div>
+    <a class="wa" href="https://wa.me/919586712288" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</nav>
+<main>
+<div id="ask">
+<h1>Get your part checked before you make it</h1>
+<p class="lead">Upload your CAD file and choose how it will be made. We check the design, and we approve every report by hand before it is emailed to you.</p>
+<form id="form">
+  <fieldset><legend>How will the part be made?</legend>
+    <div class="cards">
+      <label><input type="radio" name="process" value="injection" required> Injection molding</label>
+      <label><input type="radio" name="process" value="casting"> Casting</label>
+      <label><input type="radio" name="process" value="sheet"> Sheet metal</label>
+    </div>
+  </fieldset>
+  <fieldset id="castingBox" hidden><label class="t" for="casting">Casting method</label>
+    <select id="casting" name="casting_type"><option value="unsure">Not sure yet</option><option value="sand">Sand casting</option><option value="die">Die casting</option><option value="investment">Investment casting</option></select>
+  </fieldset>
+  <fieldset><label class="t" for="file">CAD file</label>
+    <input id="file" type="file" accept=".step,.stp,.stl" required aria-describedby="fileHelp">
+    <p class="help" id="fileHelp">STEP or STL, up to 50 MB, one part per file. STEP gives a more detailed review.</p>
+  </fieldset>
+  <fieldset id="unitBox" hidden><label class="t" for="units">Units used in the STL file</label>
+    <select id="units" name="units"><option value="mm">Millimetres</option><option value="cm">Centimetres</option><option value="inch">Inches</option></select>
+    <p class="help">STL files do not store their units, and the wrong unit makes every measurement wrong.</p>
+  </fieldset>
+  <fieldset class="two">
+    <div><label class="t" for="material">Material</label><select id="material" name="material"></select></div>
+    <div><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 500"></div>
+  </fieldset>
+  <fieldset class="two">
+    <div><label class="t" for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
+    <div><label class="t" for="email">Email for the report</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+  </fieldset>
+  <fieldset><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></fieldset>
+  <fieldset><label class="t" for="notes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500"></textarea></fieldset>
+  <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label class="check"><input type="checkbox" required> <span>I may share this file, and Akidea.in may store it and use software tools, including AI, to review it.</span></label>
+  <button id="go">Send for review</button>
+  <progress id="bar" max="1" value="0" hidden aria-label="Upload progress"></progress>
+  <p id="msg" role="status"></p>
+</form>
+</div>
+<div id="done" hidden tabindex="-1"><h1>We have your file</h1>
+<p>The report will be emailed to <b id="to"></b> after it has been checked and approved.</p><p>Your reference is <b id="ref"></b>.</p></div>
+</main>
+<script>
+// Paste the web app address from Google Apps Script between the quotes.
+const UPLOAD_URL = "";
+
+const MATERIALS = {
+  injection: [["ABS","ABS"],["PP","Polypropylene (PP)"],["PC","Polycarbonate (PC)"],["Nylon","Nylon (PA)"],["POM","Acetal (POM)"],["PE","Polyethylene (PE)"],["PS","Polystyrene (PS)"],["PMMA","Acrylic (PMMA)"],["Other","Other or not sure"]],
+  casting: ["Aluminium","Zinc","Cast iron","Steel","Stainless steel","Brass or bronze","Other or not sure"].map(m => [m, m]),
+  sheet: ["Mild steel","Stainless steel","Aluminium","Galvanised steel","Copper or brass","Other or not sure"].map(m => [m, m])
+};
+const $ = id => document.getElementById(id), form = $("form");
+
+function fillMaterials(process) {
+  $("material").replaceChildren(...(MATERIALS[process] || [["", "Choose a process first"]]).map(([v, t]) => new Option(t, v)));
+  $("castingBox").hidden = process !== "casting";
+}
+fillMaterials();
+form.addEventListener("change", e => {
+  if (e.target.name === "process") fillMaterials(e.target.value);
+  if (e.target === $("file")) $("unitBox").hidden = !/\.stl$/i.test($("file").files[0]?.name || "");
+});
+
+class Refused extends Error {}
+async function call(body, tries = 3) {
+  for (let n = 1; ; n++) {
+    try {
+      // text/plain keeps this a simple request, which Google Apps Script needs
+      const res = await fetch(UPLOAD_URL, { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body) });
+      const out = await res.json();
+      if (!out.ok) throw new Refused(out.error);
+      return out;
+    } catch (err) {
+      if (err instanceof Refused || n >= tries) throw err;
+      await new Promise(r => setTimeout(r, 1500 * n));
+    }
+  }
+}
+const toBase64 = blob => new Promise((ok, no) => {
+  const r = new FileReader();
+  r.onload = () => ok(r.result.slice(r.result.indexOf(",") + 1));
+  r.onerror = () => no(r.error);
+  r.readAsDataURL(blob);
+});
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const file = $("file").files[0], say = (text, bad) => { $("msg").textContent = text; $("msg").className = bad ? "bad" : ""; };
+  if (!UPLOAD_URL) return say("Uploads are not switched on yet. Please contact us directly.", true);
+  if (!/\.(step|stp|stl)$/i.test(file.name)) return say("Please choose a STEP or STL file.", true);
+  if (!file.size || file.size > 50 * 1024 * 1024) return say("The file must be smaller than 50 MB.", true);
+  $("go").disabled = true; $("bar").hidden = false; $("bar").value = 0; say("Uploading. Keep this page open.");
+  try {
+    const hash = await crypto.subtle.digest("SHA-256", await file.arrayBuffer());
+    const sha256 = [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2, "0")).join("");
+    const fields = Object.fromEntries(new FormData(form));
+    if (fields.process !== "casting") fields.casting_type = "";
+    if (!/\.stl$/i.test(file.name)) fields.units = "";
+    const job = await call({ ...fields, action: "start", file_name: file.name, size: file.size, sha256 }, 1);
+    for (let i = 0; i < job.chunks; i++) {
+      const data = await toBase64(file.slice(i * job.chunk_bytes, (i + 1) * job.chunk_bytes));
+      await call({ action: "chunk", id: job.id, upload_key: job.upload_key, index: i, data });
+      $("bar").value = (i + 1) / job.chunks;
+    }
+    await call({ action: "finish", id: job.id, upload_key: job.upload_key });
+    $("to").textContent = fields.email; $("ref").textContent = job.id;
+    $("ask").hidden = true; $("done").hidden = false; $("done").focus();
+  } catch (err) {
+    say(err instanceof Refused ? err.message : "The upload did not finish. Check your connection and try again.", true);
+    $("bar").hidden = true;
+  } finally { $("go").disabled = false; }
+});
+</script>
+</body>
+</html>
