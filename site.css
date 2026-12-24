@@ -1,0 +1,42 @@
+/* Akidea: one ink on white paper. Every rule is a hairline: 1px, or half a pixel on sharp screens. */
+:root{color-scheme:light;--paper:#fff;--ink:#1533a8;--soft:#4257a6;--hair:1px;--rule:#1533a8;
+/* Advent Pro draws its capital I like a 1, so that one letter comes from Jost */
+--disp:"Jost","Advent Pro","Albert Sans",sans-serif;--text:"Albert Sans",system-ui,sans-serif}
+@media(min-resolution:2dppx){:root{--hair:.5px}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--text);overflow-x:clip}
+.w{max-width:1320px;margin:0 auto;padding:0 clamp(18px,3.6vw,48px)}
+h1,h2,h3{font-family:var(--disp);font-weight:200;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,5.6vw,80px);letter-spacing:-.015em}
+h3{font-size:clamp(26px,2.5vw,34px);font-weight:300;line-height:1.1}
+p{margin:0 0 16px;max-width:60ch}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:var(--hair)}
+ul,ol{list-style:none;margin:0;padding:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.ink{--paper:#1533a8;--ink:#fff;--soft:#d5dcf7;--rule:#fff;background:var(--paper);color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font:500 17px/1.2 var(--text);text-decoration:none;color:var(--ink);background:none;border:var(--hair) solid var(--ink);border-radius:0;cursor:pointer;transition:background .2s,color .2s}
+.btn.p{background:var(--ink);color:var(--paper)}
+@media(hover:hover){.btn:hover{background:var(--ink);color:var(--paper)}.btn.p:hover{background:var(--paper);color:var(--ink)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:var(--hair) solid var(--rule)}
+nav .w{display:flex;align-items:center;height:64px;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;font:400 23px/1 var(--disp);text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo img{width:38px;height:38px;flex:none}
+.links{display:flex;gap:26px;font-size:16px;white-space:nowrap}
+.links a{text-decoration:none;padding:10px 0}
+.links a:hover,.links a[aria-current]{text-decoration:underline}
+nav details{display:none}
+nav summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:16px}
+nav summary::-webkit-details-marker{display:none}
+nav details .links{position:absolute;left:0;right:0;top:100%;display:grid;gap:0;background:var(--paper);border-block:var(--hair) solid var(--rule);font-size:20px}
+nav details .links a{padding:13px clamp(18px,3.6vw,48px);border-top:var(--hair) solid var(--rule)}
+@media(max-width:1000px){nav .w>.links{display:none}nav details{display:block}}
+@media(max-width:560px){.logo{font-size:19px;gap:7px}.logo img{width:32px;height:32px}nav .w{gap:16px}nav .w>.wa{display:none}}
+
+footer{border-top:var(--hair) solid var(--rule);padding:26px 0;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px}
+footer .f{display:flex;flex-wrap:wrap;gap:4px 24px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

@@ -5,59 +5,57 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DFM review | Akidea.in</title>
 <meta name="description" content="Upload a STEP or STL file and get a design for manufacturing review for injection molding, casting or sheet metal.">
-<link rel="icon" type="image/jpeg" href="/logo.jpg">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@200;300;400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&text=I&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 <style>
-:root{color-scheme:light;--bg:#f8fbfe;--ink:#1d2b3c;--soft:#4f6176;--line:#d6e3f0;--act:#3f6fa3;--tint:#eaf2fb;--bad:#b3261e}
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
-nav{position:sticky;top:0;z-index:10;background:rgba(248,251,254,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
-.logo img{width:36px;height:36px;border-radius:8px;flex:none}.logo b{color:var(--act);font-weight:inherit}
-.links{display:flex;gap:26px;font-size:15px;white-space:nowrap}.links a{text-decoration:none;color:var(--soft)}.links a:hover,.links a[aria-current]{color:var(--ink)}
-.wa{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;background:var(--act);color:#fff;font-weight:600;font-size:14px;text-decoration:none}
-@media(max-width:1100px){.links{display:none}}
-@media(max-width:560px){.logo{font-size:15px;gap:8px}.logo img{width:30px;height:30px}.wa{padding:0 14px}}
-main{max-width:760px;margin:0 auto;padding:clamp(40px,6vw,72px) 20px 80px}
-h1{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;font-size:clamp(36px,6vw,56px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
-.lead{font-size:18px;color:var(--soft);margin:0 0 32px;max-width:58ch}
-fieldset{border:0;padding:0;margin:0 0 28px;min-width:0}
-legend,label.t{display:block;font-weight:600;padding:0;margin:0 0 8px}
-.opt{font-weight:400;color:var(--soft)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.cards label{background:#fff;border:1px solid #a9bdd2;border-radius:14px;padding:14px;cursor:pointer;display:flex;gap:10px;align-items:center}
-.cards label:has(input:checked){border-color:var(--act);background:var(--tint);box-shadow:inset 0 0 0 1px var(--act)}
-.cards input{accent-color:var(--act);margin:0;flex:none}
+main{max-width:1320px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(18px,3.6vw,48px) 96px}
+#ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(28px,6vw,100px);align-items:start}
+h1{font-size:clamp(46px,6.2vw,88px);line-height:.94;letter-spacing:-.02em;margin:0 0 24px}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:44ch}
+fieldset{border:0;border-top:var(--hair) solid var(--rule);padding:16px 0 30px;margin:0;min-width:0}
+legend{float:left;width:100%}legend+*{clear:both}
+legend,label.t{display:block;font-weight:600;padding:0;margin:0 0 10px}
+.opt{font-weight:400}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);border:var(--hair) solid var(--rule)}
+.cards label{padding:16px 14px;cursor:pointer;display:flex;gap:10px;align-items:center;min-height:54px}
+.cards label+label{border-left:var(--hair) solid var(--rule)}
+.cards label:has(input:checked){background:var(--ink);color:var(--paper)}
+.cards label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
+.cards input{appearance:none;color:inherit;width:14px;height:14px;border:1px solid currentColor;margin:0;flex:none;outline:0}
+.cards input:checked{background:currentColor}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;font:inherit;color:inherit;padding:10px 12px;border:1px solid #8ea3b8;border-radius:12px;background:#fff}
-input[type=file]{padding:18px 12px;border-style:dashed;background:var(--tint)}
-.help{font-size:14px;color:var(--soft);margin:6px 0 0}
-.check{display:flex;gap:10px;align-items:flex-start;margin:0 0 24px}.check input{margin-top:6px}
-button{font:inherit;font-weight:600;color:#fff;background:var(--act);border:0;border-radius:999px;min-height:48px;padding:0 26px;cursor:pointer}
+input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;min-height:50px;font:inherit;color:inherit;padding:11px 12px;border:1px solid var(--ink);border-radius:0;background:var(--paper)}
+::placeholder{color:var(--soft);opacity:1}
+input[type=file]{padding:26px 16px!important;background:repeating-linear-gradient(transparent 0 5px,#1533a826 5px 6px)!important}
+input[type=file]::file-selector-button{font:inherit;font-weight:500;color:var(--paper);background:var(--ink);border:0;padding:10px 16px;margin-right:14px;cursor:pointer}
+.help{font-size:15px;margin:8px 0 0}
+.check{display:flex;gap:12px;align-items:flex-start;border-top:var(--hair) solid var(--rule);padding:18px 0 24px}.check input{margin:5px 0 0;accent-color:var(--ink);width:17px;height:17px;flex:none}
 button:disabled{opacity:.6;cursor:default}
-:focus-visible{outline:3px solid #7db8de;outline-offset:2px}
-progress{width:100%;height:10px;margin-top:20px;accent-color:var(--act)}
-#msg{margin:12px 0 0}#msg.bad{color:var(--bad)}
+progress{width:100%;height:10px;margin-top:20px;accent-color:var(--ink)}
+#msg{margin:12px 0 0}#msg.bad{color:#b3261e;font-weight:500}
 .trap{position:absolute;left:-9999px}
 [hidden]{display:none!important}
-@media(max-width:560px){.cards,.two{grid-template-columns:1fr}}
+@media(max-width:860px){#ask{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cards,.two{grid-template-columns:1fr}.cards label+label{border-left:0;border-top:var(--hair) solid var(--rule)}}
 </style>
 </head>
 <body>
 <nav aria-label="Main">
   <div class="w">
-    <a class="logo" href="/" aria-label="Akidea Engineering Solutions home"><img src="/logo.jpg" alt="" width="36" height="36"><span>akidea<b>.</b>engineering<b>.</b>solutions</span></a>
-    <div class="links"><a href="/#services">Services</a><a href="/#printing">3D printing</a><a href="/dfm-review.html" aria-current="page">DFM review</a><a href="/#engage">How we work</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></div>
+    <a class="logo" href="index.html" aria-label="Akidea Engineering Solutions home"><img src="logo.jpg" alt="" width="38" height="38"><span>akidea.engineering.solutions</span></a>
+    <div class="links"><a href="index.html#services">Services</a><a href="index.html#printing">3D printing</a><a href="dfm-review.html" aria-current="page">DFM review</a><a href="index.html#engage">How we work</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></div>
     <a class="wa" href="https://wa.me/919586712288" target="_blank" rel="noopener">WhatsApp</a>
+    <details><summary>Menu</summary><div class="links"><a href="index.html#services">Services</a><a href="index.html#printing">3D printing</a><a href="dfm-review.html" aria-current="page">DFM review</a><a href="index.html#engage">How we work</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></div></details>
   </div>
 </nav>
 <main>
 <div id="ask">
-<h1>Get your part checked before you make it</h1>
-<p class="lead">Upload your CAD file and choose how it will be made. We check the design, and we approve every report by hand before it is emailed to you.</p>
+<div><h1>Get your part checked before you make it</h1>
+<p class="lead">Upload your CAD file and choose how it will be made. We check the design, and we approve every report by hand before it is emailed to you.</p></div>
 <form id="form">
   <fieldset><legend>How will the part be made?</legend>
     <div class="cards">
@@ -89,7 +87,7 @@ progress{width:100%;height:10px;margin-top:20px;accent-color:var(--act)}
   <fieldset><label class="t" for="notes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500"></textarea></fieldset>
   <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
   <label class="check"><input type="checkbox" required> <span>I may share this file, and Akidea.in may store it and use software tools, including AI, to review it.</span></label>
-  <button id="go">Send for review</button>
+  <button id="go" class="btn p">Send for review</button>
   <progress id="bar" max="1" value="0" hidden aria-label="Upload progress"></progress>
   <p id="msg" role="status"></p>
 </form>

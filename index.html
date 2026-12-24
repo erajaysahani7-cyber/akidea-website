@@ -4,346 +4,350 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akidea Engineering Solutions</title>
-<meta name="claude:search" content="A single-page business website for an engineering consultancy offering fractional electromechanical engineering leadership, product design, 3D printing, DFM and tooling audits for hardware startups and manufacturers. Visitors read the services, engagement models and career experience, then reach out by WhatsApp, email, LinkedIn or Instagram. Light pastel blue and white page with a technical line drawing of an exploded product enclosure, like a consultant's portfolio or agency landing page.">
+<meta name="claude:search" content="A single-page business website for an engineering consultancy offering fractional electromechanical engineering leadership, product design, 3D printing, DFM and tooling audits for hardware startups and manufacturers. Visitors take a motor apart with a slider, read the services, engagement models and career experience, then reach out by WhatsApp, email, LinkedIn or Instagram. One blue ink on white, drawn entirely in hairlines, like a technical drawing or engraved plate.">
 <meta name="description" content="Akidea Engineering Solutions: fractional Head of Electromechanical Engineering and product design for hardware startups and manufacturers. Enclosures, PCB integration, DFM, NPI, tooling audits, 3D printing and tool-ready CAD by Ajay Sahani, 12+ years at Panasonic, Atomberg, Matrix and StimScience.">
 <meta property="og:title" content="Akidea Engineering Solutions | Fractional Electromechanical Engineering & Product Design">
 <meta property="og:description" content="From concept to tool-ready, mass-manufactured hardware. DFM, NPI and tooling support for hardware startups and manufacturers.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://akidea.in/">
 <link rel="canonical" href="https://akidea.in/">
-<meta name="theme-color" content="#f8fbfe">
-<link rel="icon" type="image/jpeg" href="/logo.jpg">
-<link rel="apple-touch-icon" href="/logo.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+<link rel="apple-touch-icon" href="logo.jpg">
 <meta property="og:image" content="https://akidea.in/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@200;300;400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&text=I&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Akidea Engineering Solutions","url":"https://akidea.in/","email":"buildyouridea@akidea.in","telephone":"+91-9586712288","address":{"@type":"PostalAddress","addressLocality":"Surat","addressRegion":"Gujarat","addressCountry":"IN"},"founder":{"@type":"Person","name":"Ajay Sahani","jobTitle":"Founder & Fractional Head of Electromechanical Engineering"},"sameAs":["https://www.linkedin.com/in/ajaysahanileadsme","https://instagram.com/akidea.engineering"],"areaServed":"Worldwide","description":"Fractional electromechanical engineering leadership, product design, electronics-to-enclosure integration, DFM/DFA, tooling audits and 3D printing for hardware startups and manufacturers."}
 </script>
+<link rel="stylesheet" href="site.css">
 <style>
-:root{color-scheme:light;--bg:#f8fbfe;--bg2:#eaf2fb;--line:#d6e3f0;--ink:#1d2b3c;--mute:#4f6176;--rose:#3f6fa3;--dusk:#7c95b3;--pink:#dfeaf7}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;line-height:1.05;margin:0}
-h2{font-size:clamp(32px,5vw,48px);margin-bottom:16px}
-p{margin:0 0 14px;color:var(--mute);max-width:65ch}
-a{color:inherit}
-.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-section{padding:clamp(64px,9vw,110px) 0;border-top:1px solid var(--line)}
-.lead{font-size:18px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
-.btn.p{background:var(--rose);color:#fff;border-color:var(--rose)}
-.btn svg{width:18px;height:18px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+section{padding:clamp(72px,9vw,140px) 0}
+svg{display:block;width:100%;overflow:visible}
+svg path{fill:none;stroke:var(--ink);stroke-width:.8;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+svg .f{fill:var(--paper)}
+svg .b{stroke-width:1.3}
+svg .q{stroke-width:.5}
+
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px clamp(28px,5vw,80px);align-items:end;padding-top:clamp(30px,4vw,56px)}
+h1{font-size:clamp(54px,8.3vw,122px);line-height:.9;letter-spacing:-.025em}
+.top .now{margin:0 0 14px;font-weight:500}
+.top p{margin:0}
+#asm{margin-top:clamp(20px,2.4vw,36px)}
+#asm text{font-family:var(--text);fill:var(--ink)}
+#asm .n{font-weight:600}
+.pull{display:flex;align-items:center;gap:18px;max-width:560px;margin:14px auto 0;font-size:16px}
+input[type=range]{flex:1;appearance:none;-webkit-appearance:none;height:44px;margin:0;background:linear-gradient(var(--ink),var(--ink)) center/100% var(--hair) no-repeat;cursor:ew-resize}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:34px;background:var(--paper);border:1px solid var(--ink);border-radius:0}
+input[type=range]::-moz-range-thumb{width:13px;height:32px;background:var(--paper);border:1px solid var(--ink);border-radius:0}
+
+.stats{padding:clamp(44px,5vw,72px) 0 0}
+.stats .w{display:grid;grid-template-columns:.7fr 1fr .8fr 1.7fr}
+.stats .w>div{border-top:var(--hair) solid var(--rule);padding:14px 24px 0 0}
+.stats b{display:block;font:200 clamp(56px,7vw,104px)/.95 var(--disp);letter-spacing:-.02em}
+.stats .s{font-size:clamp(38px,4.4vw,64px);padding-top:.32em;line-height:1.03}
+.stats span{display:block;margin-top:10px;max-width:26ch}
+
+.seam h2{max-width:17ch}
+.seam .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px);margin:32px 0 clamp(48px,6vw,88px) auto;max-width:900px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(24px,3.4vw,56px)}
+.three svg{overflow:hidden}
+.three h3{margin:22px 0 10px}.three p{margin:0}
+
+.lead{font-size:clamp(18px,1.5vw,21px)}
+.svc .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:36px clamp(28px,5vw,80px)}
+.svc .w>div{align-self:start;position:sticky;top:110px}
+.svc .lead{margin-top:22px}
+.svc li{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px 36px;padding:26px 0 34px;border-top:var(--hair) solid var(--rule)}
+.svc li:last-child{border-bottom:var(--hair) solid var(--rule)}
+/* On hover, the row's single rule becomes a sheaf of rules */
+.svc li::before{content:"";position:absolute;inset:0 0 auto;height:0;background:repeating-linear-gradient(transparent 0 3px,var(--rule) 3px 4px);transition:height .25s steps(4)}
+@media(hover:hover){.svc li:hover::before{height:16px}}
+.svc p{margin:4px 0 0}
+
+.print .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(28px,6vw,100px);align-items:center}
+.print .lead{margin-top:24px}
+.offer{border-block:var(--hair) solid var(--rule);padding:18px 0;margin:26px 0 0}
+.offer h3{margin-bottom:8px}.offer p{margin:0}
+#vase{max-height:560px}
+.mats{display:grid;grid-template-columns:1fr 1fr;margin-top:26px}
+.mats label{display:block;padding:14px 18px 14px 0;border-top:var(--hair) solid var(--rule);cursor:pointer;position:relative}
+.mats label+label{padding-left:18px}
+.mats input{position:absolute;opacity:0}
+.mats b{display:block;font:300 34px/1.1 var(--disp);margin-bottom:6px}
+.mats label:has(:checked){box-shadow:inset 0 5px var(--ink)}
+.mats label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
+.col{border-top:var(--hair) solid var(--rule);padding-top:14px;margin:0;max-width:none}
+
+.eng .lead{margin:22px 0 clamp(40px,5vw,64px)}
+.eng .three>div{border-top:var(--hair) solid var(--rule);padding-top:16px}
+.eng .three h3{margin:6px 0 16px;font-size:clamp(28px,2.9vw,40px);font-weight:200}
+.eng .three p+p{margin-top:14px}
+.k{font-weight:600}
+.where{display:flex;flex-wrap:wrap;gap:8px 40px;margin-top:48px}
+
+.exp{padding-top:0}
+.exp .who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px clamp(28px,5vw,80px);border-top:var(--hair) solid var(--rule);padding-top:clamp(40px,5vw,72px)}
+.exp .who h2+p{margin-top:16px}
+.tl{margin-top:clamp(40px,5vw,72px)}
+.tl li{padding-bottom:44px}
+.tl .t{font-weight:600;margin-bottom:8px}
+.ruler{height:34px}
+.r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px clamp(28px,5vw,80px);margin-top:14px}
+.r h3{margin-bottom:6px}.r p{margin:3px 0 0}
+.yrs{display:flex;justify-content:space-between;border-top:var(--hair) solid var(--rule);padding-top:8px}
+
+.kit{padding-top:0}
+.kit .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:44px clamp(28px,5vw,80px)}
+.kit h2{font-size:clamp(32px,3.4vw,48px);margin-bottom:20px}
+.kit li{border-top:var(--hair) solid var(--rule);padding:9px 0}
+.kit .c2{columns:2;column-gap:clamp(20px,3vw,48px)}
+.kit .c2 li{break-inside:avoid}
+
+.con .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px clamp(28px,5vw,80px);align-items:end}
+.con h2{font-size:clamp(50px,7.6vw,112px);line-height:.92}
+.con .lead{margin-top:26px}
+.ch a,.ch div{display:grid;grid-template-columns:7em minmax(0,1fr);padding:14px 0;border-top:var(--hair) solid var(--rule);text-decoration:none;overflow-wrap:anywhere}
+.ch li:last-child>*{border-bottom:var(--hair) solid var(--rule)}
+.ch a:hover b{text-decoration:underline;text-decoration-thickness:var(--hair)}
+.ch b{font-weight:500}
+@media(max-width:860px){
+.top,.svc .w,.print .w,.exp .who,.r,.con .w{grid-template-columns:minmax(0,1fr)}
+.svc .w>div{position:static}
+.stats .w{grid-template-columns:1fr 1fr;row-gap:32px}
+.three{grid-template-columns:minmax(0,1fr)}
+.seam .two{grid-template-columns:minmax(0,1fr)}
+.three svg{max-width:460px}
+}
+@media(max-width:560px){.svc li,.kit .w{grid-template-columns:minmax(0,1fr)}#vase{max-height:400px}}
 </style>
 </head>
-<body>
-
-<style>
-nav{position:sticky;top:0;z-index:10;background:rgba(248,251,254,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight";font-weight:600;font-size:20px;text-decoration:none;letter-spacing:-.01em}
-.logo img{width:36px;height:36px;border-radius:8px;flex:none}
-.logo b{color:var(--rose);font-weight:inherit}
-.links{display:flex;gap:26px;font-size:15px;white-space:nowrap}
-.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
-nav .btn{min-height:40px;padding:0 18px;font-size:14px}
-@media(max-width:1100px){.links{display:none}}
-@media(max-width:560px){.logo{font-size:15px;gap:8px}.logo img{width:30px;height:30px}nav .btn{padding:0 14px}}
-</style>
+<body id="top">
 <nav aria-label="Main">
   <div class="w">
-    <a class="logo" href="#top" aria-label="Akidea Engineering Solutions home"><img src="/logo.jpg" alt="" width="36" height="36"><span>akidea<b>.</b>engineering<b>.</b>solutions</span></a>
-    <div class="links"><a href="#services">Services</a><a href="#printing">3D printing</a><a href="/dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
-    <a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="logo" href="#top" aria-label="Akidea Engineering Solutions home"><img src="logo.jpg" alt="" width="38" height="38"><span>akidea.engineering.solutions</span></a>
+    <div class="links"><a href="#services">Services</a><a href="#printing">3D printing</a><a href="dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+    <a class="wa" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">WhatsApp</a>
+    <details id="menu"><summary>Menu</summary><div class="links"><a href="#services">Services</a><a href="#printing">3D printing</a><a href="dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></details>
   </div>
 </nav>
 
-<style>
-.hero{padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,90px);border:0}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.02em;margin:14px 0 22px}
-.hero h1 em{font-style:normal;color:var(--rose)}
-.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
-.tag i{width:8px;height:8px;border-radius:50%;background:#6fbf96;box-shadow:0 0 0 4px rgba(111,191,150,.2)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.draw{width:100%;height:auto;display:block}
-.draw .l{stroke:var(--ink);stroke-width:1.4;fill:none}
-.draw .d{stroke:var(--dusk);stroke-width:1;fill:none;stroke-dasharray:4 4}
-.draw .r{stroke:#5b8fc7;stroke-width:1.2;fill:#e3eef9}
-.draw text{font:12px Inter,sans-serif;fill:var(--mute)}
-.draw .rt{fill:var(--rose)}
-@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}.draw{max-width:520px;margin:0 auto}}
-</style>
-<header class="hero" id="top">
+<header>
   <div class="w">
-    <div>
-      <span class="tag"><i></i>Taking on 2 new product engagements</span>
-      <h1>Hardware that <em>actually ships</em>, on time.</h1>
-      <p class="lead">Akidea Engineering Solutions gives hardware startups, consumer and IoT brands, and manufacturers senior electromechanical engineering leadership, taking products from concept to tool-ready, mass-manufactured hardware. Without the 3+ month wait and full-time cost of hiring a lead engineer.</p>
-      <div class="cta">
-        <a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-          Chat on WhatsApp</a>
-        <a class="btn" href="#services">See services</a>
+    <div class="top">
+      <h1>Hardware that <br>actually ships, <br>on time.</h1>
+      <div>
+        <p class="now">Taking on 2 new product engagements</p>
+        <p>Akidea Engineering Solutions gives hardware startups, consumer and IoT brands, and manufacturers senior electromechanical engineering leadership, taking products from concept to tool-ready, mass-manufactured hardware. Without the 3+ month wait and full-time cost of hiring a lead engineer.</p>
+        <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn" href="#services">See services</a></div>
       </div>
     </div>
-    <svg class="draw" viewBox="0 0 520 460" role="img" aria-label="Line drawing of a product enclosure exploded into top cover, PCB and base, with dimension and draft annotations">
-      <!-- top cover -->
-      <path class="l" d="M110 92 L300 40 L430 92 L240 144 Z"/>
-      <path class="l" d="M110 92 L110 112 L240 164 L430 112 L430 92"/><path class="l" d="M240 144 L240 164"/>
-      <ellipse class="l" cx="300" cy="88" rx="26" ry="9"/>
-      <text x="318" y="30">Top cover · ABS</text>
-      <!-- explode axes -->
-      <path class="d" d="M110 112 V196 M430 112 V196 M240 164 V248"/>
-      <!-- PCB -->
-      <path class="r" d="M140 214 L300 172 L400 214 L240 256 Z"/>
-      <path class="r" d="M250 212 L280 204 L300 212 L270 220 Z"/>
-      <circle class="r" cx="200" cy="222" r="5"/><circle class="r" cx="340" cy="212" r="5"/>
-      <text class="rt" x="404" y="206">PCB · thermal path</text>
-      <path class="d" d="M140 214 V298 M400 214 V290 M240 256 V330"/>
-      <!-- base -->
-      <path class="l" d="M110 300 L300 248 L430 300 L240 352 Z"/>
-      <path class="l" d="M110 300 L110 350 L240 402 L430 350 L430 300"/><path class="l" d="M240 352 L240 402"/>
-      <path class="l" d="M150 312 L150 336 M190 324 L190 348" />
-      <text x="8" y="330">Base · snap-fits</text>
-      <!-- dimension -->
-      <path class="d" d="M110 420 L240 452 L430 404"/>
-      <path class="l" d="M106 418 l8 4 M236 450 l8 4 M426 402 l8 4"/>
-      <text x="262" y="450">2.5 mm wall · 1.5° draft</text>
-    </svg>
+    <svg id="asm" role="img" aria-label="Line drawing of a brushless motor taken apart along its axis: cover, bearing, rotor, stator, circuit board, base and screws"></svg>
+    <div class="pull"><label for="pull">Assembled</label><input id="pull" type="range" min="0" max="100" value="100" aria-label="Take the motor apart"><span aria-hidden="true">Exploded</span></div>
   </div>
 </header>
 
-<style>
-.stats{background:var(--pink);border:0;padding:40px 0}
-.stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.stat b{display:block;font:300 clamp(36px,5vw,56px)/1 "Inter Tight",sans-serif;color:var(--rose);margin-bottom:8px}
-.stat span{font-size:15px;color:var(--mute)}
-@media(max-width:700px){.stats .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
 <section class="stats" aria-label="At a glance">
   <div class="w">
-    <div class="stat"><b>12+</b><span>years in product design &amp; NPI</span></div>
-    <div class="stat"><b>4</b><span>product companies: Panasonic, Atomberg, Matrix, StimScience</span></div>
-    <div class="stat"><b>12</b><span>engineers led in a cross-functional team</span></div>
-    <div class="stat"><b>Concept → mass production</b><span>one partner across the whole build</span></div>
+    <div><b>12+</b><span>years in product design &amp; NPI</span></div>
+    <div><b>4</b><span>product companies: Panasonic, Atomberg, Matrix, StimScience</span></div>
+    <div><b>12</b><span>engineers led in a cross-functional team</span></div>
+    <div><b class="s">Concept to mass production</b><span>one partner across the whole build</span></div>
   </div>
 </section>
 
-<style>
-.prob .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-.prob ul{list-style:none;margin:0;padding:0}
-.prob li{padding:18px 0;border-bottom:1px solid var(--line);color:var(--mute)}
-.prob li b{color:var(--ink);font-weight:600;display:block;margin-bottom:4px}
-@media(max-width:820px){.prob .w{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="prob">
+<section class="seam">
   <div class="w">
-    <div>
-      <h2>Hardware rarely fails at the idea. It fails at the seams, where electronics meet mechanics.</h2>
-      <p class="lead">A design looks sleek in CAD. Then PCB fit, thermal issues, tooling changes or DFM oversights cost ₹5L–₹15L and months of launch delay. A full-time lead engineer takes 3+ months to hire and ₹25L–₹35L a year with overheads.</p>
+    <h2>Hardware rarely fails at the idea. It fails at the seams, where electronics meet mechanics.</h2>
+    <div class="two">
+      <p>A design looks sleek in CAD. Then PCB fit, thermal issues, tooling changes or DFM oversights cost ₹5L–₹15L and months of launch delay. A full-time lead engineer takes 3+ months to hire and ₹25L–₹35L a year with overheads.</p>
       <p>Akidea closes that gap with senior, hands-on electromechanical leadership on a fractional, milestone basis.</p>
     </div>
+    <div class="three">
+      <div><svg id="warp" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Tolerances don't behave like code</h3><p>A 0.15 mm molding warp can jam a snap-fit enclosure. That gets caught on the factory floor, not on screen.</p></div>
+      <div><svg id="emi" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Thermal and EMI issues hide in the real world</h3><p>Passing simulation is not passing compliance once a real motor spins up next to a sensor.</p></div>
+      <div><svg id="sup" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Supply chains aren't predictable</h3><p>Swapping a component spec when a supplier misses a lead time takes vendor trust and judgement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services" style="padding-top:0">
+  <div class="w">
+    <div><h2>Services</h2><p class="lead">From product architecture to the last screw: the enclosure, the electronics inside it, and the tooling that makes it in volume.</p></div>
     <ul>
-      <li><b>Tolerances don't behave like code</b>A 0.15 mm molding warp can jam a snap-fit enclosure. That gets caught on the factory floor, not on screen.</li>
-      <li><b>Thermal and EMI issues hide in the real world</b>Passing simulation is not passing compliance once a real motor spins up next to a sensor.</li>
-      <li><b>Supply chains aren't predictable</b>Swapping a component spec when a supplier misses a lead time takes vendor trust and judgement.</li>
+      <li><h3>Fractional engineering leadership</h3><p>Design reviews, vendor coordination and team oversight on a part-time, milestone basis.</p></li>
+      <li><h3>End-to-end electromechanical NPI</h3><p>Product architecture, enclosure design, PCB and battery packaging, and tool-ready CAD packages.</p></li>
+      <li><h3>Electronics-to-enclosure integration</h3><p>Thermal management, cable and connector routing, sensor and motor integration and EMI/ESD-aware enclosures, alongside your electrical and firmware teams.</p></li>
+      <li><h3>DFM, DFA &amp; tooling risk audits</h3><p>Catch draft, wall thickness, tolerance stack-up, PCB fit and mold issues before steel is cut.</p></li>
+      <li><h3>Plastic, sheet metal &amp; casting design</h3><p>Injection-molded plastics, sheet metal and die casting, including ingress protection (IP) sealing.</p></li>
+      <li><h3>VAVE &amp; cost reduction</h3><p>Value analysis and value engineering to cut cost on existing products without losing performance.</p></li>
     </ul>
   </div>
 </section>
 
-<style>
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:36px}
-.card{background:#fff;padding:30px 28px}
-.card h3{font-size:24px;font-weight:400;margin-bottom:12px}
-.card p{font-size:15px;margin:0}
-.card svg{width:34px;height:34px;stroke:var(--rose);fill:none;stroke-width:1.5;margin-bottom:18px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="services">
-  <div class="w">
-    <h2>Services</h2>
-    <p class="lead">From product architecture to the last screw: the enclosure, the electronics inside it, and the tooling that makes it in volume.</p>
-    <div class="grid" id="svc"></div>
-  </div>
-</section>
-
-<style>
-.print .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
-.mat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.mat div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
-.mat h3{font-size:22px;font-weight:400;margin-bottom:10px}
-.mat p{font-size:15px;margin:0}
-.mat .wide{grid-column:1/-1}
-.offer{margin-top:20px;border-left:3px solid var(--rose);padding:6px 0 6px 18px}
-.offer b{display:block;color:var(--ink);margin-bottom:4px}
-.offer p{margin:0;font-size:15px}
-@media(max-width:820px){.print .w{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.mat{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="print" id="printing">
+<section class="print ink" id="printing">
   <div class="w">
     <div>
       <h2>3D printing &amp; rapid prototyping</h2>
       <p class="lead">Test enclosures and get custom functional parts without waiting for tooling. Send your CAD or STL files for a fast quote.</p>
       <p>From there, pilot builds and vendor support carry your product through to mass production.</p>
-      <div class="offer"><b>Launch offer on orders above ₹10,000</b><p>20% off your order value, plus a free DFM review to optimise print strength, tolerances and cost before production.</p></div>
-      <div class="cta">
-        <a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20would%20like%20a%20quote%20for%203D%20printing." target="_blank" rel="noopener">Get a quote on WhatsApp</a>
-      </div>
+      <div class="offer"><h3>Launch offer on orders above ₹10,000</h3><p>20% off your order value, plus a free DFM review to optimise print strength, tolerances and cost before production.</p></div>
+      <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20would%20like%20a%20quote%20for%203D%20printing." target="_blank" rel="noopener">Get a quote on WhatsApp</a></div>
     </div>
-    <div class="mat">
-      <div><h3>FDM</h3><p>PLA, PETG, ABS, ASA and TPU for tough functional parts and enclosures.</p></div>
-      <div><h3>SLA</h3><p>High-precision resin for fine detail and smooth surfaces.</p></div>
-      <div class="wide"><h3>Colours</h3><p>A wide range of colours, with multi-colour printing available.</p></div>
+    <div>
+      <svg id="vase" viewBox="-210 -400 420 470" role="img" aria-label="A printed vase drawn as its layer lines, coarse for FDM and fine for SLA"></svg>
+      <div class="mats" role="radiogroup" aria-label="Show layer lines for">
+        <label><input type="radio" name="mat" id="fdm" value="30" checked><b>FDM</b>PLA, PETG, ABS, ASA and TPU for tough functional parts and enclosures.</label>
+        <label><input type="radio" name="mat" id="sla" value="96"><b>SLA</b>High-precision resin for fine detail and smooth surfaces.</label>
+      </div>
+      <p class="col">A wide range of colours, with multi-colour printing available.</p>
     </div>
   </div>
 </section>
 
-<style>
-.eng .w>div.rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
-.model{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg2)}
-.model h3{font-size:24px;font-weight:400;margin-bottom:6px}
-.model .k{color:var(--rose);font-size:14px;font-weight:600;margin-bottom:14px;display:block}
-.model p{font-size:15px;margin:0}.model p+p{margin-top:12px}
-.where{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;color:var(--mute);font-size:15px}
-.where b{color:var(--ink);font-weight:600}
-@media(max-width:900px){.eng .w>div.rows{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="eng" id="engage">
   <div class="w">
     <h2>How we can work together</h2>
     <p class="lead">Pick the model that fits your stage. No long hiring cycle, no fixed overhead.</p>
-    <div class="rows">
-      <div class="model"><span class="k">Monthly retainer</span><h3>Fractional Head of Electromechanical / NPI</h3><p>10–15 hours a week of senior oversight: directing your design team, running design reviews and coordinating vendors.</p></div>
-      <div class="model"><span class="k">Fixed scope</span><h3>Product design sprints</h3><p>Defined milestones that take your industrial design and PCB layout to a full electromechanical architecture, tolerance stack-up and tool-ready CAD.</p></div>
-      <div class="model"><span class="k">Fast turnaround</span><h3>DFM &amp; tooling audit</h3><p>A technical teardown of your product that flags draft, wall thickness, PCB fit, thermal and assembly risks before steel is cut.</p><p><a href="/dfm-review.html">Upload a part for a DFM review</a></p></div>
+    <div class="three">
+      <div><span class="k">Monthly retainer</span><h3>Fractional Head of Electromechanical / NPI</h3><p>10–15 hours a week of senior oversight: directing your design team, running design reviews and coordinating vendors.</p></div>
+      <div><span class="k">Fixed scope</span><h3>Product design sprints</h3><p>Defined milestones that take your industrial design and PCB layout to a full electromechanical architecture, tolerance stack-up and tool-ready CAD.</p></div>
+      <div><span class="k">Fast turnaround</span><h3>DFM &amp; tooling audit</h3><p>A technical teardown of your product that flags draft, wall thickness, PCB fit, thermal and assembly risks before steel is cut.</p><p><a href="dfm-review.html">Upload a part for a DFM review</a></p></div>
     </div>
-    <div class="where"><span><b>Remote</b> across India and abroad</span><span><b>On-site</b> in Gujarat as needed</span><span><b>Based in</b> Surat, Gujarat</span></div>
+    <div class="where"><span><b class="k">Remote</b> across India and abroad</span><span><b class="k">On-site</b> in Gujarat as needed</span><span><b class="k">Based in</b> Surat, Gujarat</span></div>
   </div>
 </section>
 
-<style>
-.exp .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
-.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
-.tl li{position:relative;padding:0 0 30px 26px}
-.tl li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--dusk)}
-.tl li:first-child::before{background:var(--rose);box-shadow:0 0 0 4px rgba(63,111,163,.16)}
-.tl .t{font-size:14px;color:var(--dusk);font-weight:500}
-.tl h3{font:600 18px/1.3 Inter,sans-serif;margin:4px 0 2px}
-.tl .c{color:var(--ink);font-size:15px;margin-bottom:6px}
-.tl p{font-size:15px;margin:0}
-@media(max-width:820px){.exp .w{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="exp" id="experience">
   <div class="w">
-    <div>
-      <h2>Ajay Sahani</h2>
-      <p class="lead">Founder &amp; Fractional Head of Electromechanical Engineering</p>
-      <p>12+ years leading electromechanical product design and new product development: smart wearables at StimScience, BLDC fans and consumer electronics at Atomberg, IP cameras and NVRs at Matrix Comsec, and electrical products at Panasonic. Hands-on in electronics-to-enclosure integration, PCB packaging and thermal management, plastic enclosures, sheet metal, die casting, DFM/DFA and tooling, with the leadership to run NPI roadmaps from design review to production ramp-up.</p>
-      <p>B.E. from Shri Labhubhai Trivedi Institute of Engineering &amp; Technology, Rajkot. Google Project Management certified.</p>
-      <a class="btn" href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener" style="margin-top:8px">Full profile on LinkedIn</a>
+    <div class="who">
+      <div><h2>Ajay Sahani</h2><p class="lead">Founder &amp; Fractional Head of Electromechanical Engineering</p><a class="btn" href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener">Full profile on LinkedIn</a></div>
+      <div><p>12+ years leading electromechanical product design and new product development: smart wearables at StimScience, BLDC fans and consumer electronics at Atomberg, IP cameras and NVRs at Matrix Comsec, and electrical products at Panasonic. Hands-on in electronics-to-enclosure integration, PCB packaging and thermal management, plastic enclosures, sheet metal, die casting, DFM/DFA and tooling, with the leadership to run NPI roadmaps from design review to production ramp-up.</p>
+      <p>B.E. from Shri Labhubhai Trivedi Institute of Engineering &amp; Technology, Rajkot. Google Project Management certified.</p></div>
     </div>
-    <ol class="tl" id="tl"></ol>
+    <ol class="tl">
+      <li><div class="t">Nov 2026 – Present</div><svg class="ruler" data-a="142" data-b="144" aria-hidden="true"></svg><div class="r"><div><h3>Founder &amp; Fractional Head of Electromechanical Engineering</h3><div>Akidea Engineering Solutions · Surat</div></div><p>Helping hardware startups, consumer/IoT brands and manufacturers take electromechanical products from concept to mass production, plus in-house 3D printing and rapid prototyping.</p></div></li>
+      <li><div class="t">Sep 2024 – Nov 2026</div><svg class="ruler" data-a="116" data-b="143" aria-hidden="true"></svg><div class="r"><div><h3>Engineering Lead, Product Design &amp; Development</h3><div>StimScience</div></div><p>Led mechanical design and product development of SOMNEE, a smart wearable.</p></div></li>
+      <li><div class="t">Aug 2023 – Sep 2024</div><svg class="ruler" data-a="103" data-b="117" aria-hidden="true"></svg><div class="r"><div><h3>Lead (SME), Product Design &amp; Development</h3><div>Matrix Comsec · Vadodara</div></div><p>Technical lead for a 12-engineer team on IP cameras, NVRs, telecom products and an attendance system. Ran VAVE, planning and design reviews.</p></div></li>
+      <li><div class="t">Dec 2021 – Jul 2023</div><svg class="ruler" data-a="83" data-b="103" aria-hidden="true"></svg><div class="r"><div><h3>R&amp;D Specialist, Project Lead</h3><div>Atomberg Technologies · Pune</div></div><p>Project lead for product design and development of BLDC fans and high-efficiency consumer electronics.</p></div></li>
+      <li><div class="t">Jan 2015 – Nov 2021</div><svg class="ruler" data-a="0" data-b="83" aria-hidden="true"></svg><div class="r"><div><h3>Sr. Product Designer, NPD (from GET)</h3><div>Panasonic India · Daman</div></div><p>Nearly 7 years growing from graduate engineer trainee to senior product designer on new electrical products.</p></div></li>
+    </ol>
+    <div class="yrs"><span>January 2015</span><span>One line is one month</span><span>Today</span></div>
   </div>
 </section>
 
-<style>
-.tools .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--mute)}
-.tools h3{font-size:28px;margin-bottom:4px}
-@media(max-width:820px){.tools .w{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="tools">
+<section class="kit">
   <div class="w">
-    <div><h3>Industries</h3><div class="chips" id="ind"></div></div>
-    <div><h3>Tools &amp; skills</h3><div class="chips" id="sk"></div></div>
+    <div><h2>Industries</h2><ul><li>Smart wearables</li><li>BLDC fans &amp; appliances</li><li>Consumer electronics</li><li>IoT devices</li><li>Telecom &amp; networking</li><li>Video surveillance</li><li>Electrical products</li><li>Industrial manufacturing</li></ul></div>
+    <div><h2>Tools &amp; skills</h2><ul class="c2"><li>SolidWorks</li><li>Creo / Pro-E</li><li>Fusion 360</li><li>AutoCAD</li><li>Electromechanical integration</li><li>PCB &amp; battery packaging</li><li>Thermal management</li><li>EMI/ESD-aware design</li><li>IP sealing</li><li>Injection molding</li><li>Sheet metal</li><li>Die casting</li><li>Tolerance stack-up</li><li>DFM / DFA</li><li>VAVE</li><li>Project management</li></ul></div>
   </div>
 </section>
 
-<style>
-.contact{background:var(--bg2)}
-.contact .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
-.contact h2{font-size:clamp(36px,5.5vw,60px)}
-.ch{list-style:none;margin:0;padding:0}
-.ch a{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px}
-.ch a:hover .v{color:var(--rose)}
-.ch svg{width:24px;height:24px;flex:none;fill:none;stroke:var(--rose);stroke-width:1.6}
-.ch .n{display:block;font-size:13px;color:var(--dusk)}
-.ch .v{display:block;font-size:17px;font-weight:500;overflow-wrap:anywhere;transition:color .15s}
-@media(max-width:820px){.contact .w{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="contact" id="contact">
+<section class="con ink" id="contact">
   <div class="w">
     <div>
       <h2>Planning a hardware launch?</h2>
       <p class="lead">Have a product cycle coming up, a tricky launch, or need more engineering capacity? Send a message with a line about your product and stage, and I'll reply within one working day.</p>
-      <div class="cta">
-        <a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">Start on WhatsApp</a>
-        <a class="btn" href="mailto:buildyouridea@akidea.in?subject=Hardware%20project%20enquiry">Email me</a>
-      </div>
+      <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">Start on WhatsApp</a><a class="btn" href="mailto:buildyouridea@akidea.in?subject=Hardware%20project%20enquiry">Email me</a></div>
     </div>
     <ul class="ch">
-      <li><a href="https://wa.me/919586712288" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.2 3.2Z"/><path d="M9 9.5c.5 2.2 2.3 4 4.5 4.6"/></svg><span><span class="n">WhatsApp</span><span class="v">+91 95867 12288</span></span></a></li>
-      <li><a href="tel:+919586712288"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span><span class="n">Phone</span><span class="v">+91 95867 12288</span></span></a></li>
-      <li><a href="mailto:buildyouridea@akidea.in"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><span class="n">Email</span><span class="v">buildyouridea@akidea.in</span></span></a></li>
-      <li><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><span><span class="n">LinkedIn</span><span class="v">in/ajaysahanileadsme</span></span></a></li>
-      <li><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg><span><span class="n">Instagram</span><span class="v">@akidea.engineering</span></span></a></li>
-      <li><a href="#top"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><span class="n">Location</span><span class="v">Surat, Gujarat, India · working worldwide</span></span></a></li>
+      <li><a href="https://wa.me/919586712288" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 95867 12288</b></a></li>
+      <li><a href="tel:+919586712288"><span>Phone</span><b>+91 95867 12288</b></a></li>
+      <li><a href="mailto:buildyouridea@akidea.in"><span>Email</span><b>buildyouridea@akidea.in</b></a></li>
+      <li><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener"><span>LinkedIn</span><b>in/ajaysahanileadsme</b></a></li>
+      <li><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener"><span>Instagram</span><b>@akidea.engineering</b></a></li>
+      <li><div><span>Location</span><b>Surat, Gujarat, India · working worldwide</b></div></li>
     </ul>
   </div>
 </section>
 
-<style>
-footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--mute)}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer a{text-decoration:none}footer a:hover{color:var(--rose)}
-</style>
-<footer>
+<footer class="ink">
   <div class="w">
     <span>© <span id="yr">2026</span> Akidea Engineering Solutions · Surat, India</span>
-    <span><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:buildyouridea@akidea.in">Email</a></span>
+    <span class="f"><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener">LinkedIn</a><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener">Instagram</a><a href="mailto:buildyouridea@akidea.in">Email</a></span>
   </div>
 </footer>
 
 <script>
 {
-const ic={
-lead:'<path d="M4 20v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2"/><circle cx="12" cy="7" r="4"/>',
-npi:'<path d="M3 17 9 11l4 4 8-8"/><path d="M15 7h6v6"/>',
-dfm:'<path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/>',
-part:'<path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/>',
-vave:'<circle cx="12" cy="12" r="9"/><path d="M15 9.5a3 3 0 0 0-3-1.5c-1.7 0-3 .9-3 2s1.3 1.6 3 2 3 .9 3 2-1.3 2-3 2a3 3 0 0 1-3-1.5M12 6v2M12 16v2"/>',
-proto:'<path d="M6 21h12M8 21V11h8v10M10 11V5h4v6"/>',
-pcb:'<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/>'};
-const svc=[
-['lead','Fractional engineering leadership','Design reviews, vendor coordination and team oversight on a part-time, milestone basis.'],
-['npi','End-to-end electromechanical NPI','Product architecture, enclosure design, PCB and battery packaging, and tool-ready CAD packages.'],
-['pcb','Electronics-to-enclosure integration','Thermal management, cable and connector routing, sensor and motor integration and EMI/ESD-aware enclosures, alongside your electrical and firmware teams.'],
-['dfm','DFM, DFA &amp; tooling risk audits','Catch draft, wall thickness, tolerance stack-up, PCB fit and mold issues before steel is cut.'],
-['part','Plastic, sheet metal &amp; casting design','Injection-molded plastics, sheet metal and die casting, including ingress protection (IP) sealing.'],
-['vave','VAVE &amp; cost reduction','Value analysis and value engineering to cut cost on existing products without losing performance.'],];
-document.getElementById('svc').innerHTML=svc.map(s=>`<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const $=i=>document.getElementById(i),{PI,sin,cos,min,max}=Math,T=2*PI,seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+const line=(p,z)=>'M'+p.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join('L')+(z?'Z':'');
+const path=(d,c='')=>`<path class="${c}" d="${d}"/>`;
 
-const tl=[
-['Nov 2026 – Present','Founder &amp; Fractional Head of Electromechanical Engineering','Akidea Engineering Solutions · Surat','Helping hardware startups, consumer/IoT brands and manufacturers take electromechanical products from concept to mass production, plus in-house 3D printing and rapid prototyping.'],
-['Sep 2024 – Nov 2026','Engineering Lead, Product Design &amp; Development','StimScience','Led mechanical design and product development of SOMNEE, a smart wearable.'],
-['Aug 2023 – Sep 2024','Lead (SME), Product Design &amp; Development','Matrix Comsec · Vadodara','Technical lead for a 12-engineer team on IP cameras, NVRs, telecom products and an attendance system. Ran VAVE, planning and design reviews.'],
-['Dec 2021 – Jul 2023','R&amp;D Specialist, Project Lead','Atomberg Technologies · Pune','Project lead for product design and development of BLDC fans and high-efficiency consumer electronics.'],
-['Jan 2015 – Nov 2021','Sr. Product Designer, NPD (from GET)','Panasonic India · Daman','Nearly 7 years growing from graduate engineer trainee to senior product designer on new electrical products.']];
-document.getElementById('tl').innerHTML=tl.map(t=>`<li><span class="t">${t[0]}</span><h3>${t[1]}</h3><div class="c">${t[2]}</div><p>${t[3]}</p></li>`).join('');
+/* The motor. Each part is a solid of revolution seen from its front end.
+   a = distance along the axis, (u,v) = position on the part's face. */
+const K=.34,C=.94;
+let tall=false;
+const P=(a,u,v)=>tall?[v,a*C+u*K]:[a*C+u*K,v];
+const arc=(a,r,s=0,e=T,cu=0,cv=0)=>seq(65,i=>{const t=s+(e-s)*i/64;return P(a,cu+r*cos(t),cv+r*sin(t))});
+const ring=(a,r,c='',cu=0,cv=0)=>path(line(arc(a,r,0,T,cu,cv),1),c);
+const side=(a,b,r,cu=0,cv=0)=>line([...arc(b,r,-PI/2,PI/2,cu,cv),...arc(a,r,PI/2,-PI/2,cu,cv)],1);
+const flutes=(a,b,r,n,s=-PI/2)=>seq(n,i=>{const t=s+PI*(i+.5)/n;return line([P(a,r*cos(t),r*sin(t)),P(b,r*cos(t),r*sin(t))])}).join('');
+const drum=(a,b,r,cu=0,cv=0)=>path(side(a,b,r,cu,cv),'f')+ring(a,r,'f',cu,cv);
+const spokes=(a,r,s,n)=>seq(n,i=>{const t=T*i/n;return line([P(a,r*cos(t),r*sin(t)),P(a,s*cos(t),s*sin(t))])}).join('');
+const face=(a,t,pts)=>line(pts.map(([r,w])=>P(a,r*cos(t)-w*sin(t),r*sin(t)+w*cos(t))),1);
+const box=(a,u,v,w,h)=>path(line([P(a,u-w,v-h),P(a,u+w,v-h),P(a,u+w,v+h),P(a,u-w,v+h)],1),'f');
+const screws=seq(3,i=>.35+i*T/3);
 
-const chip=(id,a)=>document.getElementById(id).innerHTML=a.map(x=>`<span>${x}</span>`).join('');
-chip('ind',['Smart wearables','BLDC fans &amp; appliances','Consumer electronics','IoT devices','Telecom &amp; networking','Video surveillance','Electrical products','Industrial manufacturing']);
-chip('sk',['SolidWorks','Creo / Pro-E','Fusion 360','AutoCAD','Electromechanical integration','PCB &amp; battery packaging','Thermal management','EMI/ESD-aware design','IP sealing','Injection molding','Sheet metal','Die casting','Tolerance stack-up','DFM / DFA','VAVE','Project management']);
+const parts={
+ screw:()=>screws.map(t=>{const u=112*cos(t),v=112*sin(t);return drum(44,52,11,u,v)+drum(0,44,5,u,v)+path(seq(9,i=>line(arc(5+i*4,5,-PI/2,PI/2,u,v))).join(''),'q')}).join(''),
+ well:()=>ring(0,150,'f b')+`<clipPath id="cw"><path d="${line(arc(0,140),1)}"/></clipPath><g clip-path="url(#cw)">`+path(flutes(0,90,140,70,PI/2),'q')+ring(90,140,'f')+[118,60,54].map(r=>ring(90,r,'q')).join('')+screws.map(t=>drum(50,90,13,112*cos(t),112*sin(t))+ring(50,5,'',112*cos(t),112*sin(t))).join('')+'</g>'+ring(0,140),
+ pcb:()=>drum(0,5,126).replaceAll('"f"','"f b"')+path(seq(7,i=>line(arc(0,62+i*5,.25,1.25))).join('')+seq(7,i=>line(arc(0,62+i*5,PI+.3,PI+1.3))).join('')+spokes(0,92,118,72),'q')+ring(0,26)+box(0,-10,-72,34,20)+box(-6,-10,-72,34,20)+box(0,60,30,18,18)+box(0,-76,18,13,26)+drum(-26,0,15,30,82)+drum(-26,0,15,-22,88)+screws.map(t=>ring(0,6,'f',112*cos(t),112*sin(t))).join(''),
+ stator:()=>drum(0,46,104)+path(seq(11,i=>line(arc(4+i*4,104,-PI/2,PI/2))).join(''),'q')+ring(0,97,'q')+seq(12,i=>{const t=T*i/12+.13;return path(face(0,t,[[40,-7],[84,-7],[88,-22],[97,-20],[97,20],[88,22],[84,7],[40,7]]),'f')+path(seq(8,j=>line([[47+j*5,-11-j*.7],[47+j*5,11+j*.7]].map(([r,w])=>P(-5,r*cos(t)-w*sin(t),r*sin(t)+w*cos(t))))).join(''))}).join('')+ring(0,40,'f')+ring(0,27),
+ rotor:()=>drum(0,62,124).replaceAll('"f"','"f b"')+path(flutes(0,62,124,64),'q')+ring(0,114)+path(spokes(0,100,112,96),'q')+ring(0,98)+seq(8,i=>{const t=T*i/8;return path(line([...arc(0,86,t+.12,t+.66),...arc(0,48,t+.62,t+.16)],1))}).join('')+ring(0,36)+drum(-14,0,17)+ring(-14,9),
+ bearing:()=>drum(0,22,46)+path(seq(4,i=>line(arc(4+i*5,46,-PI/2,PI/2))).join(''),'q')+ring(0,39)+ring(0,25)+seq(10,i=>ring(0,6.4,'f',32*cos(T*i/10),32*sin(T*i/10))).join('')+ring(0,18,'f'),
+ shell:()=>path(line([...arc(0,150,-PI/2,PI/2),...arc(95,150,PI/2,-PI/2)],1),'f b')+path(flutes(0,95,150,76),'q')+path(line(arc(12,150,-PI/2,PI/2))+line(arc(83,150,-PI/2,PI/2))),
+ cover:()=>drum(0,26,150).replaceAll('"f"','"f b"')+path(seq(5,i=>line(arc(4+i*4.5,150,-PI/2,PI/2))).join(''),'q')+seq(9,i=>ring(0,146-i*i*.7,'q')).join('')+path(spokes(0,44,88,108),'q')+ring(0,88)+ring(0,44)+ring(-5,34,'f')+ring(-5,29,'q')
+};
+/* name, assembled position, exploded position, radius, middle, label */
+const plan=[['screw',560,1160,118,20,'Screws','last to go in'],['well',526,925,0,0],['pcb',606,750,126,2,'PCB','thermal path'],['stator',548,565,104,20,'Stator','windings'],['rotor',532,375,124,30,'Rotor','magnets'],['bearing',528,232,46,8,'Bearing','press fit'],['shell',526,925,150,46,'Base','ribbed wall'],['cover',500,62,150,10,'Cover','ABS']];
+const asm=$('asm'),pull=$('pull');
+function build(){
+ tall=asm.clientWidth<600;
+ const s=(tall?380:1240)/(asm.clientWidth||1240);
+ asm.setAttribute('viewBox',tall?'-170 -10 380 1240':'0 -160 1240 '+Math.round(326+s*50));
+ if(tall)asm.setAttribute('viewBox','-160 0 560 1240');
+ const f=(tall?560/asm.clientWidth:s)*15;
+ asm.innerHTML=path(tall?'M0 0V1240':'M0 0H1240','q" stroke-dasharray="18 4 3 4')+plan.map(([k,,,r,m,n,d])=>`<g id="g-${k}">`+(n?`<g class="lab">${path(tall?`M${r+6} ${m*C}H196`:`M${m*C} ${r+4}V${160+f*2.3}`)}<text font-size="${f}" ${tall?`x="204" y="${m*C+f*.3}"`:`x="${m*C+f*.5}" y="${160+f*1}"`}><tspan class="n">${n}</tspan><tspan ${tall?`x="204"`:`x="${m*C+f*.5}"`} dy="${f*1.25}">${d}</tspan></text></g>`:'')+parts[k]()+'</g>').join('');
+ pose();
+}
+function pose(){
+ const e=pull.value/100;
+ for(const [k,a,b] of plan){const d=(a+50+(b-a-50)*e)*C;$('g-'+k).setAttribute('transform',tall?`translate(0 ${d})`:`translate(${d} 0)`)}
+ for(const l of asm.querySelectorAll('.lab'))l.style.opacity=max(0,e*4-3);
+}
+let W=0;const ro=new ResizeObserver(()=>{if(asm.clientWidth!==W){W=asm.clientWidth;build()}});build();ro.observe(asm);
+let run=0;
+pull.addEventListener('input',()=>{run=0;pose()});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!document.hidden){
+ let t0;run=1;pull.value=0;pose();
+ const tick=t=>{if(!run)return;t0??=t+350;const x=min(1,max(0,(t-t0)/1700));pull.value=100*(1-(1-x)**4);pose();if(x<1)requestAnimationFrame(tick)};
+ requestAnimationFrame(tick);
+}
 
-document.getElementById('yr').textContent=new Date().getFullYear();
+/* Three failure drawings */
+const bow=x=>84-46*sin(PI*(x-10)/340);
+$('warp').innerHTML=path(seq(86,i=>{const x=10+i*4;return `M${x} 84V${bow(x).toFixed(1)}`}).join(''),'q')+path('M10 84H350','b')+path(line(seq(69,i=>[10+i*5,bow(10+i*5)])),'b')+path('M10 98V150H350V98M10 98H44V112H28M350 98H316V112H332','b')+path('M10 150H350V162H10Z'+seq(43,i=>`M${10+i*8} 162l4 -12`).join(''),'q');
+$('emi').innerHTML=path(seq(12,i=>{const r=16+i*6;return `M${112-r} 84a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0`}).join(''),'q')+path(seq(10,i=>{const r=28+i*6;return `M${244-r} 84a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0`}).join(''),'q')+path('M96 84a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M108 84h8M112 80v8','f b')+path('M228 68h32v32h-32ZM220 74h8M220 84h8M220 94h8M260 74h8M260 84h8M260 94h8','f b');
+$('sup').innerHTML=path(seq(15,i=>{const y=14+i*10;return i===7?'':`M10 ${y}H350`}).join(''),'q')+path('M10 84H128M128 77v14M10 134H150C200 134 190 84 240 84H350','b')+path('M136 84H232" stroke-dasharray="3 5');
+
+/* One line per printed layer */
+function vase(n){
+ $('vase').innerHTML=seq(n+1,i=>{const z=i/n,R=104+44*sin(z*4.6+.5)-14*z,p=(q=1)=>line(seq(121,j=>{const t=T*j/120,r=q*R*(1+.09*cos(7*t+z*3.2));return[r*cos(t),r*sin(t)*.3-z*350]}),1);return path(p(),'f')+(i===n?path(p(.9)):'')}).join('');
+}
+for(const r of document.querySelectorAll('[name=mat]'))r.addEventListener('change',()=>vase(+r.value));
+vase(+document.querySelector('[name=mat]:checked').value);
+
+/* Career rulers: one line per month since January 2015 */
+for(const s of document.querySelectorAll('.ruler')){
+ const a=+s.dataset.a,b=+s.dataset.b;
+ s.setAttribute('viewBox','0 0 1440 34');s.setAttribute('preserveAspectRatio','none');
+ s.innerHTML=path(seq(145,i=>i>=a&&i<=b?'':`M${i*10} 34v${i%12?-5:-11}`).join(''),'q')+path(seq(b-a+1,i=>`M${(a+i)*10} 34V0`).join(''),'b');
+}
+$('menu').addEventListener('click',e=>{if(e.target.closest('a'))$('menu').open=false});
+$('yr').textContent=new Date().getFullYear();
 }
 </script>
 </body>
