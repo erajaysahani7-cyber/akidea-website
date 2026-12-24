@@ -1,0 +1,29 @@
+main{max-width:1320px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(18px,3.6vw,48px) 96px}
+#ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(28px,6vw,100px);align-items:start}
+h1{font-size:clamp(46px,6.2vw,88px);line-height:.94;letter-spacing:-.02em;margin:0 0 24px}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:44ch}
+fieldset{border:0;border-top:var(--hair) solid var(--rule);padding:16px 0 30px;margin:0;min-width:0}
+legend{float:left;width:100%}legend+*{clear:both}
+legend,label.t{display:block;font-weight:600;padding:0;margin:0 0 10px}
+.opt{font-weight:400}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);border:var(--hair) solid var(--rule)}
+.cards label{padding:16px 14px;cursor:pointer;display:flex;gap:10px;align-items:center;min-height:54px}
+.cards label+label{border-left:var(--hair) solid var(--rule)}
+.cards label:has(input:checked){background:var(--lilac)}
+.cards label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
+.cards input{appearance:none;color:inherit;width:14px;height:14px;border:1px solid currentColor;margin:0;flex:none;outline:0}
+.cards input:checked{background:currentColor}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;min-height:50px;font:inherit;color:inherit;padding:11px 12px;border:1px solid var(--ink);border-radius:0;background:var(--paper)}
+::placeholder{color:var(--soft);opacity:1}
+input[type=file]{padding:26px 16px!important;background:repeating-linear-gradient(transparent 0 5px,#39436b2e 5px 6px)!important}
+input[type=file]::file-selector-button{font:inherit;font-weight:500;color:var(--ink);background:var(--lilac);border:1px solid var(--ink);padding:10px 16px;margin-right:14px;cursor:pointer}
+.help{font-size:15px;margin:8px 0 0}
+.check{display:flex;gap:12px;align-items:flex-start;border-top:var(--hair) solid var(--rule);padding:18px 0 24px}.check input{margin:5px 0 0;accent-color:var(--ink);width:17px;height:17px;flex:none}
+button:disabled{opacity:.6;cursor:default}
+progress{width:100%;height:10px;margin-top:20px;accent-color:var(--ink)}
+#msg{margin:12px 0 0}#msg.bad{color:#b3261e;font-weight:500}
+.trap{position:absolute;left:-9999px}
+[hidden]{display:none!important}
+@media(max-width:860px){#ask{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cards,.two{grid-template-columns:1fr}.cards label+label{border-left:0;border-top:var(--hair) solid var(--rule)}}

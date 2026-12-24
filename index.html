@@ -1,150 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Akidea Engineering Solutions</title>
-<meta name="claude:search" content="A single-page business website for an engineering consultancy offering fractional electromechanical engineering leadership, product design, 3D printing, DFM and tooling audits for hardware startups and manufacturers. Visitors take a motor apart with a slider, read the services, engagement models and career experience, then reach out by WhatsApp, email, LinkedIn or Instagram. One blue ink on white, drawn entirely in hairlines, like a technical drawing or engraved plate.">
-<meta name="description" content="Akidea Engineering Solutions: fractional Head of Electromechanical Engineering and product design for hardware startups and manufacturers. Enclosures, PCB integration, DFM, NPI, tooling audits, 3D printing and tool-ready CAD by Ajay Sahani, 12+ years at Panasonic, Atomberg, Matrix and StimScience.">
-<meta property="og:title" content="Akidea Engineering Solutions | Fractional Electromechanical Engineering & Product Design">
-<meta property="og:description" content="From concept to tool-ready, mass-manufactured hardware. DFM, NPI and tooling support for hardware startups and manufacturers.">
+<title>Electromechanical Product Design &amp; DFM, Surat | Akidea</title>
+<meta name="claude:search" content="A single-page business website for an engineering consultancy offering fractional electromechanical engineering leadership, product design, 3D printing, DFM and tooling audits for hardware startups and manufacturers. Visitors take a motor apart with a slider, read the services, engagement models and career experience, then reach out by WhatsApp, email, LinkedIn or Instagram. Slate ink on warm white with pastel fills, drawn in hairlines, like a technical drawing or engraved plate.">
+<meta name="description" content="Akidea Engineering Solutions in Surat, India: fractional engineering leadership, enclosure and product design, DFM audits and 3D printing for hardware startups.">
+<link rel="canonical" href="https://akidea.in/">
+<meta property="og:title" content="Electromechanical Product Design &amp; DFM, Surat | Akidea">
+<meta property="og:description" content="Akidea Engineering Solutions in Surat, India: fractional engineering leadership, enclosure and product design, DFM audits and 3D printing for hardware startups.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://akidea.in/">
-<link rel="canonical" href="https://akidea.in/">
-<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Akidea Engineering Solutions">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://akidea.in/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Line drawing of a motor taken apart, in pastel colours">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fffdfa">
 <link rel="icon" type="image/jpeg" href="logo.jpg">
 <link rel="apple-touch-icon" href="logo.jpg">
-<meta property="og:image" content="https://akidea.in/logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:wght@200;300;400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&text=I&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Akidea Engineering Solutions","url":"https://akidea.in/","email":"buildyouridea@akidea.in","telephone":"+91-9586712288","address":{"@type":"PostalAddress","addressLocality":"Surat","addressRegion":"Gujarat","addressCountry":"IN"},"founder":{"@type":"Person","name":"Ajay Sahani","jobTitle":"Founder & Fractional Head of Electromechanical Engineering"},"sameAs":["https://www.linkedin.com/in/ajaysahanileadsme","https://instagram.com/akidea.engineering"],"areaServed":"Worldwide","description":"Fractional electromechanical engineering leadership, product design, electronics-to-enclosure integration, DFM/DFA, tooling audits and 3D printing for hardware startups and manufacturers."}
-</script>
+<link rel="preload" href="fonts/advent-pro-200.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
-<style>
-section{padding:clamp(72px,9vw,140px) 0}
-svg{display:block;width:100%;overflow:visible}
-svg path{fill:none;stroke:var(--ink);stroke-width:.8;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-svg .f{fill:var(--paper)}
-svg .b{stroke-width:1.3}
-svg .q{stroke-width:.5}
-
-.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px clamp(28px,5vw,80px);align-items:end;padding-top:clamp(30px,4vw,56px)}
-h1{font-size:clamp(54px,8.3vw,122px);line-height:.9;letter-spacing:-.025em}
-.top .now{margin:0 0 14px;font-weight:500}
-.top p{margin:0}
-#asm{margin-top:clamp(20px,2.4vw,36px)}
-#asm text{font-family:var(--text);fill:var(--ink)}
-#asm .n{font-weight:600}
-.pull{display:flex;align-items:center;gap:18px;max-width:560px;margin:14px auto 0;font-size:16px}
-input[type=range]{flex:1;appearance:none;-webkit-appearance:none;height:44px;margin:0;background:linear-gradient(var(--ink),var(--ink)) center/100% var(--hair) no-repeat;cursor:ew-resize}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:34px;background:var(--paper);border:1px solid var(--ink);border-radius:0}
-input[type=range]::-moz-range-thumb{width:13px;height:32px;background:var(--paper);border:1px solid var(--ink);border-radius:0}
-
-.stats{padding:clamp(44px,5vw,72px) 0 0}
-.stats .w{display:grid;grid-template-columns:.7fr 1fr .8fr 1.7fr}
-.stats .w>div{border-top:var(--hair) solid var(--rule);padding:14px 24px 0 0}
-.stats b{display:block;font:200 clamp(56px,7vw,104px)/.95 var(--disp);letter-spacing:-.02em}
-.stats .s{font-size:clamp(38px,4.4vw,64px);padding-top:.32em;line-height:1.03}
-.stats span{display:block;margin-top:10px;max-width:26ch}
-
-.seam h2{max-width:17ch}
-.seam .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px);margin:32px 0 clamp(48px,6vw,88px) auto;max-width:900px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(24px,3.4vw,56px)}
-.three svg{overflow:hidden}
-.three h3{margin:22px 0 10px}.three p{margin:0}
-
-.lead{font-size:clamp(18px,1.5vw,21px)}
-.svc .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:36px clamp(28px,5vw,80px)}
-.svc .w>div{align-self:start;position:sticky;top:110px}
-.svc .lead{margin-top:22px}
-.svc li{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px 36px;padding:26px 0 34px;border-top:var(--hair) solid var(--rule)}
-.svc li:last-child{border-bottom:var(--hair) solid var(--rule)}
-/* On hover, the row's single rule becomes a sheaf of rules */
-.svc li::before{content:"";position:absolute;inset:0 0 auto;height:0;background:repeating-linear-gradient(transparent 0 3px,var(--rule) 3px 4px);transition:height .25s steps(4)}
-@media(hover:hover){.svc li:hover::before{height:16px}}
-.svc p{margin:4px 0 0}
-
-.print .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(28px,6vw,100px);align-items:center}
-.print .lead{margin-top:24px}
-.offer{border-block:var(--hair) solid var(--rule);padding:18px 0;margin:26px 0 0}
-.offer h3{margin-bottom:8px}.offer p{margin:0}
-#vase{max-height:560px}
-.mats{display:grid;grid-template-columns:1fr 1fr;margin-top:26px}
-.mats label{display:block;padding:14px 18px 14px 0;border-top:var(--hair) solid var(--rule);cursor:pointer;position:relative}
-.mats label+label{padding-left:18px}
-.mats input{position:absolute;opacity:0}
-.mats b{display:block;font:300 34px/1.1 var(--disp);margin-bottom:6px}
-.mats label:has(:checked){box-shadow:inset 0 5px var(--ink)}
-.mats label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:4px}
-.col{border-top:var(--hair) solid var(--rule);padding-top:14px;margin:0;max-width:none}
-
-.eng .lead{margin:22px 0 clamp(40px,5vw,64px)}
-.eng .three>div{border-top:var(--hair) solid var(--rule);padding-top:16px}
-.eng .three h3{margin:6px 0 16px;font-size:clamp(28px,2.9vw,40px);font-weight:200}
-.eng .three p+p{margin-top:14px}
-.k{font-weight:600}
-.where{display:flex;flex-wrap:wrap;gap:8px 40px;margin-top:48px}
-
-.exp{padding-top:0}
-.exp .who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px clamp(28px,5vw,80px);border-top:var(--hair) solid var(--rule);padding-top:clamp(40px,5vw,72px)}
-.exp .who h2+p{margin-top:16px}
-.tl{margin-top:clamp(40px,5vw,72px)}
-.tl li{padding-bottom:44px}
-.tl .t{font-weight:600;margin-bottom:8px}
-.ruler{height:34px}
-.r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px clamp(28px,5vw,80px);margin-top:14px}
-.r h3{margin-bottom:6px}.r p{margin:3px 0 0}
-.yrs{display:flex;justify-content:space-between;border-top:var(--hair) solid var(--rule);padding-top:8px}
-
-.kit{padding-top:0}
-.kit .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:44px clamp(28px,5vw,80px)}
-.kit h2{font-size:clamp(32px,3.4vw,48px);margin-bottom:20px}
-.kit li{border-top:var(--hair) solid var(--rule);padding:9px 0}
-.kit .c2{columns:2;column-gap:clamp(20px,3vw,48px)}
-.kit .c2 li{break-inside:avoid}
-
-.con .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px clamp(28px,5vw,80px);align-items:end}
-.con h2{font-size:clamp(50px,7.6vw,112px);line-height:.92}
-.con .lead{margin-top:26px}
-.ch a,.ch div{display:grid;grid-template-columns:7em minmax(0,1fr);padding:14px 0;border-top:var(--hair) solid var(--rule);text-decoration:none;overflow-wrap:anywhere}
-.ch li:last-child>*{border-bottom:var(--hair) solid var(--rule)}
-.ch a:hover b{text-decoration:underline;text-decoration-thickness:var(--hair)}
-.ch b{font-weight:500}
-@media(max-width:860px){
-.top,.svc .w,.print .w,.exp .who,.r,.con .w{grid-template-columns:minmax(0,1fr)}
-.svc .w>div{position:static}
-.stats .w{grid-template-columns:1fr 1fr;row-gap:32px}
-.three{grid-template-columns:minmax(0,1fr)}
-.seam .two{grid-template-columns:minmax(0,1fr)}
-.three svg{max-width:460px}
-}
-@media(max-width:560px){.svc li,.kit .w{grid-template-columns:minmax(0,1fr)}#vase{max-height:400px}}
-</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://akidea.in/#business","name":"Akidea Engineering Solutions","url":"https://akidea.in/","logo":"https://akidea.in/logo.jpg","image":"https://akidea.in/og.png","email":"buildyouridea@akidea.in","telephone":"+91-9586712288","address":{"@type":"PostalAddress","addressLocality":"Surat","addressRegion":"Gujarat","addressCountry":"IN"},"founder":{"@type":"Person","@id":"https://akidea.in/#ajay","name":"Ajay Sahani","jobTitle":"Founder & Fractional Head of Electromechanical Engineering","sameAs":["https://www.linkedin.com/in/ajaysahanileadsme"]},"sameAs":["https://www.linkedin.com/in/ajaysahanileadsme","https://instagram.com/akidea.engineering"],"areaServed":["Surat","Gujarat","India","Worldwide"],"knowsAbout":["Electromechanical product design","New product introduction","Electronics enclosure design","Design for manufacturing","Design for assembly","Injection molding","Sheet metal design","Die casting","Value engineering","3D printing","Rapid prototyping"],"description":"Fractional electromechanical engineering leadership, product design, electronics-to-enclosure integration, DFM/DFA, tooling audits and 3D printing for hardware startups and manufacturers.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Fractional engineering leadership","url":"https://akidea.in/fractional-engineering-leadership.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Electromechanical product design and NPI","url":"https://akidea.in/electromechanical-product-design.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Electronics enclosure design","url":"https://akidea.in/electronics-enclosure-design.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"DFM, DFA and tooling audits","url":"https://akidea.in/dfm-tooling-audit.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Plastic, sheet metal and casting design","url":"https://akidea.in/plastic-sheet-metal-casting-design.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"VAVE and cost reduction","url":"https://akidea.in/vave-cost-reduction.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D printing in Surat","url":"https://akidea.in/3d-printing-surat.html"}}]}},{"@type":"WebSite","@id":"https://akidea.in/#website","url":"https://akidea.in/","name":"Akidea Engineering Solutions","alternateName":"Akidea","publisher":{"@id":"https://akidea.in/#business"},"inLanguage":"en-IN"}]}
+</script>
 </head>
 <body id="top">
 <nav aria-label="Main">
   <div class="w">
     <a class="logo" href="#top" aria-label="Akidea Engineering Solutions home"><img src="logo.jpg" alt="" width="38" height="38"><span>akidea.engineering.solutions</span></a>
-    <div class="links"><a href="#services">Services</a><a href="#printing">3D printing</a><a href="dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
-    <a class="wa" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">WhatsApp</a>
-    <details id="menu"><summary>Menu</summary><div class="links"><a href="#services">Services</a><a href="#printing">3D printing</a><a href="dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></details>
+    <div class="links"><a href="#services">Services</a><a href="3d-printing-surat.html">3D printing</a><a href="dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+    <a class="wa" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <details id="menu"><summary>Menu</summary><div class="links"><a href="#services">Services</a><a href="3d-printing-surat.html">3D printing</a><a href="dfm-review.html">DFM review</a><a href="#engage">How we work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></details>
   </div>
 </nav>
-
+<main>
 <header>
   <div class="w">
     <div class="top">
       <h1>Hardware that <br>actually ships, <br>on time.</h1>
       <div>
-        <p class="now">Taking on 2 new product engagements</p>
+        <p class="now">Electromechanical product design and DFM consultancy in Surat, India. Taking on 2 new product engagements.</p>
         <p>Akidea Engineering Solutions gives hardware startups, consumer and IoT brands, and manufacturers senior electromechanical engineering leadership, taking products from concept to tool-ready, mass-manufactured hardware. Without the 3+ month wait and full-time cost of hiring a lead engineer.</p>
-        <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn" href="#services">See services</a></div>
+        <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a><a class="btn" href="#services">See services</a></div>
       </div>
     </div>
-    <svg id="asm" role="img" aria-label="Line drawing of a brushless motor taken apart along its axis: cover, bearing, rotor, stator, circuit board, base and screws"></svg>
+    <svg class="motor" data-fig="motor" role="img" aria-label="Line drawing of a brushless motor taken apart along its axis: cover, bearing, rotor, stator, circuit board, base and screws"></svg>
     <div class="pull"><label for="pull">Assembled</label><input id="pull" type="range" min="0" max="100" value="100" aria-label="Take the motor apart"><span aria-hidden="true">Exploded</span></div>
   </div>
 </header>
@@ -166,38 +72,38 @@ input[type=range]::-moz-range-thumb{width:13px;height:32px;background:var(--pape
       <p>Akidea closes that gap with senior, hands-on electromechanical leadership on a fractional, milestone basis.</p>
     </div>
     <div class="three">
-      <div><svg id="warp" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Tolerances don't behave like code</h3><p>A 0.15 mm molding warp can jam a snap-fit enclosure. That gets caught on the factory floor, not on screen.</p></div>
-      <div><svg id="emi" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Thermal and EMI issues hide in the real world</h3><p>Passing simulation is not passing compliance once a real motor spins up next to a sensor.</p></div>
-      <div><svg id="sup" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Supply chains aren't predictable</h3><p>Swapping a component spec when a supplier misses a lead time takes vendor trust and judgement.</p></div>
+      <div><svg data-fig="warp" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Tolerances don't behave like code</h3><p>A 0.15 mm molding warp can jam a snap-fit enclosure. That gets caught on the factory floor, not on screen.</p></div>
+      <div><svg data-fig="emi" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Thermal and EMI issues hide in the real world</h3><p>Passing simulation is not passing compliance once a real motor spins up next to a sensor.</p></div>
+      <div><svg data-fig="supply" viewBox="0 0 360 170" aria-hidden="true"></svg><h3>Supply chains aren't predictable</h3><p>Swapping a component spec when a supplier misses a lead time takes vendor trust and judgement.</p></div>
     </div>
   </div>
 </section>
 
-<section class="svc" id="services" style="padding-top:0">
+<section class="svc" id="services">
   <div class="w">
     <div><h2>Services</h2><p class="lead">From product architecture to the last screw: the enclosure, the electronics inside it, and the tooling that makes it in volume.</p></div>
     <ul>
-      <li><h3>Fractional engineering leadership</h3><p>Design reviews, vendor coordination and team oversight on a part-time, milestone basis.</p></li>
-      <li><h3>End-to-end electromechanical NPI</h3><p>Product architecture, enclosure design, PCB and battery packaging, and tool-ready CAD packages.</p></li>
-      <li><h3>Electronics-to-enclosure integration</h3><p>Thermal management, cable and connector routing, sensor and motor integration and EMI/ESD-aware enclosures, alongside your electrical and firmware teams.</p></li>
-      <li><h3>DFM, DFA &amp; tooling risk audits</h3><p>Catch draft, wall thickness, tolerance stack-up, PCB fit and mold issues before steel is cut.</p></li>
-      <li><h3>Plastic, sheet metal &amp; casting design</h3><p>Injection-molded plastics, sheet metal and die casting, including ingress protection (IP) sealing.</p></li>
-      <li><h3>VAVE &amp; cost reduction</h3><p>Value analysis and value engineering to cut cost on existing products without losing performance.</p></li>
+      <li><h3><a href="fractional-engineering-leadership.html">Fractional engineering leadership</a></h3><p>Design reviews, vendor coordination and team oversight on a part-time, milestone basis.</p></li>
+      <li><h3><a href="electromechanical-product-design.html">End-to-end electromechanical NPI</a></h3><p>Product architecture, enclosure design, PCB and battery packaging, and tool-ready CAD packages.</p></li>
+      <li><h3><a href="electronics-enclosure-design.html">Electronics-to-enclosure integration</a></h3><p>Thermal management, cable and connector routing, sensor and motor integration and EMI/ESD-aware enclosures, alongside your electrical and firmware teams.</p></li>
+      <li><h3><a href="dfm-tooling-audit.html">DFM, DFA &amp; tooling risk audits</a></h3><p>Catch draft, wall thickness, tolerance stack-up, PCB fit and mold issues before steel is cut.</p></li>
+      <li><h3><a href="plastic-sheet-metal-casting-design.html">Plastic, sheet metal &amp; casting design</a></h3><p>Injection-molded plastics, sheet metal and die casting, including ingress protection (IP) sealing.</p></li>
+      <li><h3><a href="vave-cost-reduction.html">VAVE &amp; cost reduction</a></h3><p>Value analysis and value engineering to cut cost on existing products without losing performance.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="print ink" id="printing">
+<section class="print lilac" id="printing">
   <div class="w">
     <div>
       <h2>3D printing &amp; rapid prototyping</h2>
       <p class="lead">Test enclosures and get custom functional parts without waiting for tooling. Send your CAD or STL files for a fast quote.</p>
       <p>From there, pilot builds and vendor support carry your product through to mass production.</p>
       <div class="offer"><h3>Launch offer on orders above ₹10,000</h3><p>20% off your order value, plus a free DFM review to optimise print strength, tolerances and cost before production.</p></div>
-      <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20would%20like%20a%20quote%20for%203D%20printing." target="_blank" rel="noopener">Get a quote on WhatsApp</a></div>
+      <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20would%20like%20a%20quote%20for%203D%20printing." target="_blank" rel="noopener noreferrer">Get a quote on WhatsApp</a><a class="btn" href="3d-printing-surat.html">3D printing in Surat</a></div>
     </div>
     <div>
-      <svg id="vase" viewBox="-210 -400 420 470" role="img" aria-label="A printed vase drawn as its layer lines, coarse for FDM and fine for SLA"></svg>
+      <svg class="vase" data-fig="vase" viewBox="-210 -400 420 470" role="img" aria-label="A printed vase drawn as its layer lines, coarse for FDM and fine for SLA"></svg>
       <div class="mats" role="radiogroup" aria-label="Show layer lines for">
         <label><input type="radio" name="mat" id="fdm" value="30" checked><b>FDM</b>PLA, PETG, ABS, ASA and TPU for tough functional parts and enclosures.</label>
         <label><input type="radio" name="mat" id="sla" value="96"><b>SLA</b>High-precision resin for fine detail and smooth surfaces.</label>
@@ -223,7 +129,7 @@ input[type=range]::-moz-range-thumb{width:13px;height:32px;background:var(--pape
 <section class="exp" id="experience">
   <div class="w">
     <div class="who">
-      <div><h2>Ajay Sahani</h2><p class="lead">Founder &amp; Fractional Head of Electromechanical Engineering</p><a class="btn" href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener">Full profile on LinkedIn</a></div>
+      <div><h2>Ajay Sahani</h2><p class="lead">Founder &amp; Fractional Head of Electromechanical Engineering</p><a class="btn" href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener noreferrer">Full profile on LinkedIn</a></div>
       <div><p>12+ years leading electromechanical product design and new product development: smart wearables at StimScience, BLDC fans and consumer electronics at Atomberg, IP cameras and NVRs at Matrix Comsec, and electrical products at Panasonic. Hands-on in electronics-to-enclosure integration, PCB packaging and thermal management, plastic enclosures, sheet metal, die casting, DFM/DFA and tooling, with the leadership to run NPI roadmaps from design review to production ramp-up.</p>
       <p>B.E. from Shri Labhubhai Trivedi Institute of Engineering &amp; Technology, Rajkot. Google Project Management certified.</p></div>
     </div>
@@ -245,110 +151,32 @@ input[type=range]::-moz-range-thumb{width:13px;height:32px;background:var(--pape
   </div>
 </section>
 
-<section class="con ink" id="contact">
+<section class="con sky" id="contact">
   <div class="w">
     <div>
       <h2>Planning a hardware launch?</h2>
       <p class="lead">Have a product cycle coming up, a tricky launch, or need more engineering capacity? Send a message with a line about your product and stage, and I'll reply within one working day.</p>
-      <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener">Start on WhatsApp</a><a class="btn" href="mailto:buildyouridea@akidea.in?subject=Hardware%20project%20enquiry">Email me</a></div>
+      <div class="cta"><a class="btn p" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener noreferrer">Start on WhatsApp</a><a class="btn" href="mailto:buildyouridea@akidea.in?subject=Hardware%20project%20enquiry">Email me</a></div>
     </div>
     <ul class="ch">
-      <li><a href="https://wa.me/919586712288" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 95867 12288</b></a></li>
+      <li><a href="https://wa.me/919586712288" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><b>+91 95867 12288</b></a></li>
       <li><a href="tel:+919586712288"><span>Phone</span><b>+91 95867 12288</b></a></li>
       <li><a href="mailto:buildyouridea@akidea.in"><span>Email</span><b>buildyouridea@akidea.in</b></a></li>
-      <li><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener"><span>LinkedIn</span><b>in/ajaysahanileadsme</b></a></li>
-      <li><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener"><span>Instagram</span><b>@akidea.engineering</b></a></li>
+      <li><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>in/ajaysahanileadsme</b></a></li>
+      <li><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener noreferrer"><span>Instagram</span><b>@akidea.engineering</b></a></li>
       <li><div><span>Location</span><b>Surat, Gujarat, India · working worldwide</b></div></li>
     </ul>
   </div>
 </section>
+</main>
 
-<footer class="ink">
+<footer class="sky">
   <div class="w">
+    <div class="svcs"><a href="fractional-engineering-leadership.html">Fractional engineering leadership</a><a href="electromechanical-product-design.html">Electromechanical product design and NPI</a><a href="electronics-enclosure-design.html">Electronics enclosure design</a><a href="dfm-tooling-audit.html">DFM, DFA and tooling audits</a><a href="plastic-sheet-metal-casting-design.html">Plastic, sheet metal and casting design</a><a href="vave-cost-reduction.html">VAVE and cost reduction</a><a href="3d-printing-surat.html">3D printing in Surat</a></div>
     <span>© <span id="yr">2026</span> Akidea Engineering Solutions · Surat, India</span>
-    <span class="f"><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener">LinkedIn</a><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener">Instagram</a><a href="mailto:buildyouridea@akidea.in">Email</a></span>
+    <span class="f"><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:buildyouridea@akidea.in">Email</a></span>
   </div>
 </footer>
-
-<script>
-{
-const $=i=>document.getElementById(i),{PI,sin,cos,min,max}=Math,T=2*PI,seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
-const line=(p,z)=>'M'+p.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join('L')+(z?'Z':'');
-const path=(d,c='')=>`<path class="${c}" d="${d}"/>`;
-
-/* The motor. Each part is a solid of revolution seen from its front end.
-   a = distance along the axis, (u,v) = position on the part's face. */
-const K=.34,C=.94;
-let tall=false;
-const P=(a,u,v)=>tall?[v,a*C+u*K]:[a*C+u*K,v];
-const arc=(a,r,s=0,e=T,cu=0,cv=0)=>seq(65,i=>{const t=s+(e-s)*i/64;return P(a,cu+r*cos(t),cv+r*sin(t))});
-const ring=(a,r,c='',cu=0,cv=0)=>path(line(arc(a,r,0,T,cu,cv),1),c);
-const side=(a,b,r,cu=0,cv=0)=>line([...arc(b,r,-PI/2,PI/2,cu,cv),...arc(a,r,PI/2,-PI/2,cu,cv)],1);
-const flutes=(a,b,r,n,s=-PI/2)=>seq(n,i=>{const t=s+PI*(i+.5)/n;return line([P(a,r*cos(t),r*sin(t)),P(b,r*cos(t),r*sin(t))])}).join('');
-const drum=(a,b,r,cu=0,cv=0)=>path(side(a,b,r,cu,cv),'f')+ring(a,r,'f',cu,cv);
-const spokes=(a,r,s,n)=>seq(n,i=>{const t=T*i/n;return line([P(a,r*cos(t),r*sin(t)),P(a,s*cos(t),s*sin(t))])}).join('');
-const face=(a,t,pts)=>line(pts.map(([r,w])=>P(a,r*cos(t)-w*sin(t),r*sin(t)+w*cos(t))),1);
-const box=(a,u,v,w,h)=>path(line([P(a,u-w,v-h),P(a,u+w,v-h),P(a,u+w,v+h),P(a,u-w,v+h)],1),'f');
-const screws=seq(3,i=>.35+i*T/3);
-
-const parts={
- screw:()=>screws.map(t=>{const u=112*cos(t),v=112*sin(t);return drum(44,52,11,u,v)+drum(0,44,5,u,v)+path(seq(9,i=>line(arc(5+i*4,5,-PI/2,PI/2,u,v))).join(''),'q')}).join(''),
- well:()=>ring(0,150,'f b')+`<clipPath id="cw"><path d="${line(arc(0,140),1)}"/></clipPath><g clip-path="url(#cw)">`+path(flutes(0,90,140,70,PI/2),'q')+ring(90,140,'f')+[118,60,54].map(r=>ring(90,r,'q')).join('')+screws.map(t=>drum(50,90,13,112*cos(t),112*sin(t))+ring(50,5,'',112*cos(t),112*sin(t))).join('')+'</g>'+ring(0,140),
- pcb:()=>drum(0,5,126).replaceAll('"f"','"f b"')+path(seq(7,i=>line(arc(0,62+i*5,.25,1.25))).join('')+seq(7,i=>line(arc(0,62+i*5,PI+.3,PI+1.3))).join('')+spokes(0,92,118,72),'q')+ring(0,26)+box(0,-10,-72,34,20)+box(-6,-10,-72,34,20)+box(0,60,30,18,18)+box(0,-76,18,13,26)+drum(-26,0,15,30,82)+drum(-26,0,15,-22,88)+screws.map(t=>ring(0,6,'f',112*cos(t),112*sin(t))).join(''),
- stator:()=>drum(0,46,104)+path(seq(11,i=>line(arc(4+i*4,104,-PI/2,PI/2))).join(''),'q')+ring(0,97,'q')+seq(12,i=>{const t=T*i/12+.13;return path(face(0,t,[[40,-7],[84,-7],[88,-22],[97,-20],[97,20],[88,22],[84,7],[40,7]]),'f')+path(seq(8,j=>line([[47+j*5,-11-j*.7],[47+j*5,11+j*.7]].map(([r,w])=>P(-5,r*cos(t)-w*sin(t),r*sin(t)+w*cos(t))))).join(''))}).join('')+ring(0,40,'f')+ring(0,27),
- rotor:()=>drum(0,62,124).replaceAll('"f"','"f b"')+path(flutes(0,62,124,64),'q')+ring(0,114)+path(spokes(0,100,112,96),'q')+ring(0,98)+seq(8,i=>{const t=T*i/8;return path(line([...arc(0,86,t+.12,t+.66),...arc(0,48,t+.62,t+.16)],1))}).join('')+ring(0,36)+drum(-14,0,17)+ring(-14,9),
- bearing:()=>drum(0,22,46)+path(seq(4,i=>line(arc(4+i*5,46,-PI/2,PI/2))).join(''),'q')+ring(0,39)+ring(0,25)+seq(10,i=>ring(0,6.4,'f',32*cos(T*i/10),32*sin(T*i/10))).join('')+ring(0,18,'f'),
- shell:()=>path(line([...arc(0,150,-PI/2,PI/2),...arc(95,150,PI/2,-PI/2)],1),'f b')+path(flutes(0,95,150,76),'q')+path(line(arc(12,150,-PI/2,PI/2))+line(arc(83,150,-PI/2,PI/2))),
- cover:()=>drum(0,26,150).replaceAll('"f"','"f b"')+path(seq(5,i=>line(arc(4+i*4.5,150,-PI/2,PI/2))).join(''),'q')+seq(9,i=>ring(0,146-i*i*.7,'q')).join('')+path(spokes(0,44,88,108),'q')+ring(0,88)+ring(0,44)+ring(-5,34,'f')+ring(-5,29,'q')
-};
-/* name, assembled position, exploded position, radius, middle, label */
-const plan=[['screw',560,1160,118,20,'Screws','last to go in'],['well',526,925,0,0],['pcb',606,750,126,2,'PCB','thermal path'],['stator',548,565,104,20,'Stator','windings'],['rotor',532,375,124,30,'Rotor','magnets'],['bearing',528,232,46,8,'Bearing','press fit'],['shell',526,925,150,46,'Base','ribbed wall'],['cover',500,62,150,10,'Cover','ABS']];
-const asm=$('asm'),pull=$('pull');
-function build(){
- tall=asm.clientWidth<600;
- const s=(tall?380:1240)/(asm.clientWidth||1240);
- asm.setAttribute('viewBox',tall?'-170 -10 380 1240':'0 -160 1240 '+Math.round(326+s*50));
- if(tall)asm.setAttribute('viewBox','-160 0 560 1240');
- const f=(tall?560/asm.clientWidth:s)*15;
- asm.innerHTML=path(tall?'M0 0V1240':'M0 0H1240','q" stroke-dasharray="18 4 3 4')+plan.map(([k,,,r,m,n,d])=>`<g id="g-${k}">`+(n?`<g class="lab">${path(tall?`M${r+6} ${m*C}H196`:`M${m*C} ${r+4}V${160+f*2.3}`)}<text font-size="${f}" ${tall?`x="204" y="${m*C+f*.3}"`:`x="${m*C+f*.5}" y="${160+f*1}"`}><tspan class="n">${n}</tspan><tspan ${tall?`x="204"`:`x="${m*C+f*.5}"`} dy="${f*1.25}">${d}</tspan></text></g>`:'')+parts[k]()+'</g>').join('');
- pose();
-}
-function pose(){
- const e=pull.value/100;
- for(const [k,a,b] of plan){const d=(a+50+(b-a-50)*e)*C;$('g-'+k).setAttribute('transform',tall?`translate(0 ${d})`:`translate(${d} 0)`)}
- for(const l of asm.querySelectorAll('.lab'))l.style.opacity=max(0,e*4-3);
-}
-let W=0;const ro=new ResizeObserver(()=>{if(asm.clientWidth!==W){W=asm.clientWidth;build()}});build();ro.observe(asm);
-let run=0;
-pull.addEventListener('input',()=>{run=0;pose()});
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!document.hidden){
- let t0;run=1;pull.value=0;pose();
- const tick=t=>{if(!run)return;t0??=t+350;const x=min(1,max(0,(t-t0)/1700));pull.value=100*(1-(1-x)**4);pose();if(x<1)requestAnimationFrame(tick)};
- requestAnimationFrame(tick);
-}
-
-/* Three failure drawings */
-const bow=x=>84-46*sin(PI*(x-10)/340);
-$('warp').innerHTML=path(seq(86,i=>{const x=10+i*4;return `M${x} 84V${bow(x).toFixed(1)}`}).join(''),'q')+path('M10 84H350','b')+path(line(seq(69,i=>[10+i*5,bow(10+i*5)])),'b')+path('M10 98V150H350V98M10 98H44V112H28M350 98H316V112H332','b')+path('M10 150H350V162H10Z'+seq(43,i=>`M${10+i*8} 162l4 -12`).join(''),'q');
-$('emi').innerHTML=path(seq(12,i=>{const r=16+i*6;return `M${112-r} 84a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0`}).join(''),'q')+path(seq(10,i=>{const r=28+i*6;return `M${244-r} 84a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0`}).join(''),'q')+path('M96 84a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M108 84h8M112 80v8','f b')+path('M228 68h32v32h-32ZM220 74h8M220 84h8M220 94h8M260 74h8M260 84h8M260 94h8','f b');
-$('sup').innerHTML=path(seq(15,i=>{const y=14+i*10;return i===7?'':`M10 ${y}H350`}).join(''),'q')+path('M10 84H128M128 77v14M10 134H150C200 134 190 84 240 84H350','b')+path('M136 84H232" stroke-dasharray="3 5');
-
-/* One line per printed layer */
-function vase(n){
- $('vase').innerHTML=seq(n+1,i=>{const z=i/n,R=104+44*sin(z*4.6+.5)-14*z,p=(q=1)=>line(seq(121,j=>{const t=T*j/120,r=q*R*(1+.09*cos(7*t+z*3.2));return[r*cos(t),r*sin(t)*.3-z*350]}),1);return path(p(),'f')+(i===n?path(p(.9)):'')}).join('');
-}
-for(const r of document.querySelectorAll('[name=mat]'))r.addEventListener('change',()=>vase(+r.value));
-vase(+document.querySelector('[name=mat]:checked').value);
-
-/* Career rulers: one line per month since January 2015 */
-for(const s of document.querySelectorAll('.ruler')){
- const a=+s.dataset.a,b=+s.dataset.b;
- s.setAttribute('viewBox','0 0 1440 34');s.setAttribute('preserveAspectRatio','none');
- s.innerHTML=path(seq(145,i=>i>=a&&i<=b?'':`M${i*10} 34v${i%12?-5:-11}`).join(''),'q')+path(seq(b-a+1,i=>`M${(a+i)*10} 34V0`).join(''),'b');
-}
-$('menu').addEventListener('click',e=>{if(e.target.closest('a'))$('menu').open=false});
-$('yr').textContent=new Date().getFullYear();
-}
-</script>
+<script src="site.js"></script>
 </body>
 </html>
