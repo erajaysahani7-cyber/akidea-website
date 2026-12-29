@@ -44,15 +44,15 @@
 <main>
 <div id="ask">
 <div><h1>Get your 3D prototype made</h1>
-<p class="lead">Upload your 3D model and choose how the prototype should be made. We review the part for that process, then ask vendors in India for quotations. The service is free.</p>
+<p class="lead">Upload your 3D models, up to 10 at a time, and choose how the prototypes should be made. We review each part for its process, then ask vendors in India for quotations. The service is free.</p>
 <ol class="steps">
-  <li>We check your part for the process you chose. An engineer approves the report before it is emailed to you.</li>
+  <li>We check each part for the process you chose. An engineer approves the report before it is emailed to you. Every part gets its own report.</li>
   <li>If something needed for a quotation is missing, we email you questions.</li>
-  <li>We send the file to vendors that match the part and take the first three quotations we receive.</li>
+  <li>We find vendors for your parts and send each vendor only the parts it can make. We take the first three quotations we receive for each part.</li>
 </ol>
 <p>Have a 2D drawing for production instead? <a href="vendor-finder.html">Find a vendor for your drawing</a>.</p></div>
-<form id="form">
-  <div class="nda"><h2>Does your part need an NDA?</h2><p>If it does, please do not upload it here. We send files to vendors without an NDA.</p></div>
+<form id="form" data-kind="prototype">
+  <div class="nda"><h2>Do your parts need an NDA?</h2><p>If they do, please do not upload them here. We send files to vendors without an NDA.</p></div>
   <fieldset><legend>How should the prototype be made?</legend>
     <div class="cards pick">
       <label><input type="radio" name="process" value="fdm" required> <span><b>FDM 3D printing</b> Low cost, tough plastic</span></label>
@@ -64,15 +64,17 @@
       <label><input type="radio" name="process" value="vacuum"> <span><b>Vacuum casting</b> About 10 to 20 molded-look copies</span></label>
     </div>
   </fieldset>
-  <fieldset><label class="t" for="file">3D model</label>
-    <input id="file" type="file" accept=".step,.stp,.stl" required aria-describedby="fileHelp">
-    <p class="help" id="fileHelp">STEP or STL, up to 10 MB, one part per file. STEP gives a more detailed review.</p>
+  <fieldset><label class="t" for="file">3D models</label>
+    <input id="file" type="file" multiple accept=".step,.stp,.stl" required aria-describedby="fileHelp">
+    <p class="help" id="fileHelp">STEP or STL, one part per file. Up to 10 files and 15 MB in total. STEP gives a more detailed review.</p>
+    <p class="help bad" id="fileMsg" role="status"></p>
+    <div id="parts" hidden></div>
   </fieldset>
   <fieldset id="unitBox" hidden><label class="t" for="units">Units used in the STL file</label>
     <select id="units" name="units"><option value="mm">Millimetres</option><option value="cm">Centimetres</option><option value="inch">Inches</option></select>
     <p class="help">STL files do not store their units, and the wrong unit makes every measurement wrong.</p>
   </fieldset>
-  <fieldset class="two">
+  <fieldset class="two one">
     <div><label class="t" for="material">Material</label><select id="material" name="material"></select></div>
     <div><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 5"></div>
   </fieldset>
@@ -90,16 +92,16 @@
     <div><label class="t" for="email">Email for the report and questions</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
   </fieldset>
   <fieldset><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></fieldset>
-  <fieldset><label class="t" for="notes">What will the prototype be used for? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example a fit check, a load test or a display model. Add the finish, the color and the date you need it.</p></fieldset>
+  <fieldset><label class="t" for="notes">What will the prototypes be used for? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example a fit check, a load test or a display model. Add the finish, the color and the date you need them.</p></fieldset>
   <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
-  <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>This part does not need an NDA and I may share it. Akidea.in may store the file, use software tools, including AI, to review it, and send it to vendors for quotations.</span></label>
-  <button id="go" class="btn p">Send my part</button>
+  <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>These parts do not need an NDA and I may share them. Akidea.in may store the files, use software tools, including AI, to review them, and send them to vendors for quotations.</span></label>
+  <button id="go" class="btn p">Send my files</button>
   <progress id="bar" max="1" value="0" hidden aria-label="Upload progress"></progress>
   <p id="msg" role="status"></p>
 </form>
 </div>
-<div id="done" hidden tabindex="-1"><h1>We have your part</h1>
-<p>We will email the review to <b id="to"></b> after an engineer has approved it. If we need more details for quotations, we will email you questions. Please check your spam folder too.</p><p>Your reference is <b id="ref"></b>.</p></div>
+<div id="done" hidden tabindex="-1"><h1>We have <span id="got">your part</span></h1>
+<p>We will email a review of each part to <b id="to"></b> after an engineer has approved it. If we need more details for quotations, we will email you questions. Please check your spam folder too.</p><p>Your reference is <b id="ref"></b>.</p></div>
 </main>
 <a class="wa-fab" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"></a>
 <footer class="sky">
@@ -110,6 +112,6 @@
   </div>
 </footer>
 <script src="site.js"></script>
-<script src="prototype.js"></script>
+<script src="upload.js"></script>
 </body>
 </html>
