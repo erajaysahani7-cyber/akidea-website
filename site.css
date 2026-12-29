@@ -39,7 +39,7 @@ img{display:block;max-width:100%}
 .wa-ico::before,.wa-fab::before{content:"";flex:none;width:1.45em;height:1.45em;background:url(img/whatsapp.svg) center/contain no-repeat}
 .btn.wa-ico,.sky .btn.wa-ico{background:var(--wa);border-color:var(--wa);color:#06281a}
 @media(hover:hover){.btn.wa-ico:hover,.sky .btn.wa-ico:hover{background:#1fbd5a;border-color:#1fbd5a;color:#06281a}}
-nav .btn.wa-ico{min-height:40px;padding:0 15px;font-size:15px;gap:8px}
+nav .btn.wa-ico{min-height:46px;padding:0 17px}
 .ch .wa-ico{display:inline-flex;align-items:center;gap:8px}
 .ch .wa-ico::before{background-image:url(img/whatsapp-green.svg)}
 .wa-fab{position:fixed;z-index:9;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--wa);box-shadow:0 2px 5px #0003,0 8px 22px -6px #0b3d2466;transition:background .2s}
@@ -47,21 +47,39 @@ nav .btn.wa-ico{min-height:40px;padding:0 15px;font-size:15px;gap:8px}
 .wa-fab:focus-visible{outline-color:var(--navy)}
 @media(hover:hover){.wa-fab:hover{background:#1fbd5a}}
 
-nav{position:sticky;top:0;z-index:10;background:var(--paper)}
-nav .w{display:flex;align-items:center;height:64px;gap:26px}
-.logo{display:flex;align-items:center;gap:11px;font:600 28px/1 Oxanium,sans-serif;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap}
-.logo img{width:36px;height:36px;flex:none}
-.logo small{display:block;font:400 11.5px/1.1 Oxanium,sans-serif;letter-spacing:0;color:var(--soft);margin-top:2px}
-.links{display:flex;gap:20px;font-size:15.5px;white-space:nowrap}
-.links a{text-decoration:none;padding:10px 0}
-.links a:hover,.links a[aria-current]{text-decoration:underline}
+/* Header: logo and contact details, then the tabs. Only the tabs stay in view while scrolling. */
+nav{position:sticky;top:-96px;z-index:10;background:var(--paper)}
+nav .w{display:flex;align-items:center;height:96px;gap:34px}
+.logo{display:flex;align-items:center;gap:14px;font:600 40px/1 Oxanium,sans-serif;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo img{width:56px;height:56px;flex:none}
+.logo small{display:block;font:400 16px/1.1 Oxanium,sans-serif;letter-spacing:0;color:var(--soft);margin-top:3px}
+.facts{display:flex;gap:34px;white-space:nowrap}
+.facts>*{display:flex;align-items:center;gap:12px;font-size:13.5px;line-height:1.3;color:var(--soft);text-decoration:none}
+.facts b{display:block;font-weight:600;font-size:15.5px;color:var(--ink)}
+.facts>*::before{content:"";width:38px;height:38px;border-radius:8px;background:var(--pale) center/18px no-repeat}
+.facts .ph::before{background-image:url(img/phone.svg)}.facts .ml::before{background-image:url(img/mail.svg)}.facts .pn::before{background-image:url(img/pin.svg)}
+.facts a:hover b{text-decoration:underline}
+.tabs{background:var(--navy);color:#fff}
+.tabs .w{height:54px}
+.links a{text-decoration:none}
+.tabs .links{flex:1;display:flex;justify-content:space-between;margin:0 -18px;font-size:16px;font-weight:500;white-space:nowrap}
+.tabs a{padding:0 18px;line-height:54px;transition:background .2s,box-shadow .2s}
+.tabs a:hover,.tabs a[aria-current]{background:#ffffff14;box-shadow:inset 0 -4px var(--coral)}
+.tabs a:focus-visible{outline-offset:-4px}
 nav details{display:none}
-nav summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:16px}
+nav summary{list-style:none;cursor:pointer;width:44px;height:44px;font-size:0;background:linear-gradient(var(--ink) 2px,transparent 2px 8px,var(--ink) 8px 10px,transparent 10px 16px,var(--ink) 16px) center/26px 18px no-repeat}
 nav summary::-webkit-details-marker{display:none}
-nav details .links{position:absolute;left:0;right:0;top:100%;display:grid;gap:0;background:var(--paper);border-block:1px solid var(--rule);font-size:20px}
+nav details .links{position:absolute;left:0;right:0;top:100%;display:grid;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 24px 30px -24px #14274e80;font-size:20px}
 nav details .links a{padding:13px var(--gut);border-top:1px solid var(--rule)}
-@media(max-width:1270px){nav .w>.links{display:none}nav details{display:block}}
-@media(max-width:560px){.logo{font-size:25px}.logo img{width:32px;height:32px}nav .w{gap:16px}nav .w>.wa-ico{display:none}}
+nav details .links a[aria-current]{box-shadow:inset 4px 0 var(--coral)}
+@media(max-width:1200px){.facts .pn{display:none}}
+@media(max-width:1020px){
+nav{top:0}nav .w{height:74px;gap:18px}
+.logo{font-size:29px;gap:11px}.logo img{width:42px;height:42px}.logo small{font-size:12px;margin-top:2px}
+.tabs .w,.facts .ml{display:none}
+.tabs{height:5px;background:linear-gradient(90deg,var(--navy) 78%,var(--coral) 78%)}
+nav details{display:block}}
+@media(max-width:640px){nav .facts,nav .w>.wa-ico{display:none}}
 
 /* The three upload services */
 .land{padding:clamp(30px,3.6vw,56px) 0 clamp(50px,5vw,80px);background:linear-gradient(#fff,#eef1f6)}
