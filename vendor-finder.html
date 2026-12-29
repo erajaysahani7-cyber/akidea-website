@@ -42,40 +42,39 @@
   <div class="tabs"><div class="w"><div class="links"><a href="./#services">Services</a><a href="3d-printing-surat.html">3D printing</a><a href="dfm-review.html">DFM review</a><a href="vendor-finder.html" aria-current=page>Find a vendor</a><a href="3d-prototype.html">3D prototype</a><a href="./#engage">How we work</a><a href="./#experience">Experience</a><a href="./#contact">Contact</a></div></div></div>
 </nav>
 <main>
-<div id="ask">
-<div><h1>Find a vendor for your part</h1>
-<p class="lead">Upload your drawings, up to 10 files at a time. We look for vendors in India who can make your parts and ask them for quotations. The service is free.</p>
+<div id="ask" class="stack">
+<div class="intro"><h1>Find a vendor for your part</h1>
+<div><p class="lead">Upload your drawings, up to 10 files at a time. We look for vendors in India who can make your parts and ask them for quotations. The service is free.</p></div></div>
 <ol class="steps">
   <li>We read your drawings. If something needed for a quotation is missing, we email you questions, usually within half an hour.</li>
   <li>We find vendors for your parts. Each vendor gets only the drawings of the parts it can make.</li>
   <li>We take the first three quotations we receive for each part.</li>
-</ol></div>
+</ol>
 <form id="form" data-kind="vendor">
   <div class="nda"><h2>Do your drawings need an NDA?</h2><p>If they do, please do not upload them here. We send drawings to vendors without an NDA.</p></div>
-  <fieldset><label class="t" for="file">Drawings or CAD files</label>
-    <input id="file" type="file" multiple accept=".pdf,.dxf,.jpg,.jpeg,.png,.step,.stp,.stl" required aria-describedby="fileHelp">
+  <fieldset><legend>Drawings or CAD files</legend>
     <p class="help" id="fileHelp">PDF, DXF, JPG, PNG, STEP or STL. Up to 10 files and 15 MB in total. A PDF with dimensions works best.</p>
+    <div id="parts"></div>
+    <div class="slot" id="slot"><b id="slotTitle">File 1</b><span class="btn p" id="slotBtn">Choose a file</span><span id="slotNote">or drop it here</span>
+      <input id="file" type="file" multiple accept=".pdf,.dxf,.jpg,.jpeg,.png,.step,.stp,.stl" required aria-labelledby="slotTitle slotBtn" aria-describedby="fileHelp fileMsg"></div>
     <p class="help bad" id="fileMsg" role="status"></p>
-    <div id="parts" hidden></div>
   </fieldset>
-  <fieldset><legend>Where should the vendor be?</legend>
-    <div class="cards two-up">
-      <label><input type="radio" name="area" value="anywhere" required> Anywhere in India</label>
-      <label><input type="radio" name="area" value="near"> Near me</label>
-    </div>
-  </fieldset>
-  <fieldset id="cityBox" hidden><label class="t" for="city">Your city and PIN code</label>
-    <input id="city" name="city" maxlength="100" autocomplete="off" placeholder="For example Surat 395006" disabled required>
-  </fieldset>
-  <fieldset class="two">
-    <div><label class="t" for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
-    <div><label class="t" for="email">Email for our questions</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
-  </fieldset>
-  <fieldset class="two">
-    <div><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
-    <div class="one"><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 500"></div>
-  </fieldset>
-  <fieldset><label class="t" for="notes">Anything the drawings do not show? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example material, finish or the date you need the parts.</p></fieldset>
+  <div class="cols"><div>
+    <fieldset><legend>Where should the vendor be?</legend>
+      <div class="cards two-up">
+        <label><input type="radio" name="area" value="anywhere" required> Anywhere in India</label>
+        <label><input type="radio" name="area" value="near"> Near me</label>
+      </div>
+    </fieldset>
+    <fieldset id="cityBox" hidden><label class="t" for="city">Your city and PIN code</label>
+      <input id="city" name="city" maxlength="100" autocomplete="off" placeholder="For example Surat 395006" disabled required>
+    </fieldset>
+    <fieldset><label class="t" for="notes">Anything the drawings do not show? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example material, finish or the date you need the parts.</p></fieldset>
+  </div><div>
+    <fieldset><label class="t" for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></fieldset>
+    <fieldset><label class="t" for="email">Email for our questions</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></fieldset>
+    <fieldset><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></fieldset>
+  </div></div>
   <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
   <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>These files do not need an NDA and I may share them. Akidea.in may store them, use software tools, including AI, to read them, and send them to vendors for quotations.</span></label>
   <button id="go" class="btn p">Send my files</button>

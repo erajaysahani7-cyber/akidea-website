@@ -19,7 +19,7 @@ const isStl = file => /\.stl$/i.test(file.name);
 
 // ---------------------------------------------------------------- files and parts
 
-let parts = [];   // each part: { files, quantity } and, for a prototype, { process, material, units }
+let parts = [];   // each part: { files, quantity } and, for a prototype, { process, material, units }; process "" means the one chosen above
 const allFiles = () => parts.flatMap(p => p.files);
 const totalSize = files => files.reduce((sum, f) => sum + f.size, 0);
 const sizeText = n => n < 1048576 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1048576).toFixed(1)} MB`;
@@ -27,18 +27,7 @@ const stem = file => file.name.replace(/\.\w+$/, "").toLowerCase();
 const mainProcess = () => form.elements.process?.value || "";
 const materialsFor = process => MATERIALS[process] ? [...MATERIALS[process], "Other or not sure"] : [];
 
-/** With one part, the normal boxes of the form hold its answers. They move to the part when a second one comes. */
-function addPart(files, at = parts.length) {
-  if (parts.length === 1) Object.assign(parts[0], { quantity: $("quantity").value }, proto && { material: $("material").value, units: $("units").value });
-  parts.splice(at, 0, { files, quantity: "", process: "", material: "", units: "mm" });
-}
-function keepLast(part) {
-  $("quantity").value = part.quantity;
-  if (!proto) return;
-  if (part.process) form.elements.process.value = part.process;
-  fillMaterials($("material"), mainProcess(), part.material);
-  $("units").value = part.units;
-}
+const newPart = files => ({ files, quantity: "", process: "", material: "", units: "mm" });
 
 function addFiles(picked) {
   const refused = [];
@@ -52,7 +41,7 @@ function addFiles(picked) {
     else if (totalSize(now) + file.size > MAX_MB * 1048576) refused.push(`${file.name} was left out, because the files would be larger than ${MAX_MB} MB together.`);
     else {
       const same = !proto && parts.find(p => p.files.some(f => stem(f) === stem(file)));   // bracket.pdf and bracket.step
-      if (same) same.files.push(file); else addPart([file]);
+      if (same) same.files.push(file); else parts.push(newPart([file]));
     }
   }
   $("fileMsg").textContent = refused.join(" ");
@@ -61,25 +50,19 @@ function addFiles(picked) {
 
 function removeFile(file) {
   parts.forEach(p => { p.files = p.files.filter(f => f !== file); });
-  dropEmpty();
+  parts = parts.filter(p => p.files.length);
   $("fileMsg").textContent = "";
   draw();
   $("file").focus();
 }
 
-function dropEmpty() {
-  const left = parts.filter(p => p.files.length);
-  if (left.length === 1 && parts.length > 1) keepLast(left[0]);
-  parts = left;
-}
-
 function moveFile(file, to) {
   const from = parts.find(p => p.files.includes(file)), at = to === "new" ? parts.indexOf(from) + 1 : +to;
-  if (to === "new") addPart([], at);
+  if (to === "new") parts.splice(at, 0, newPart([]));
   const target = parts[at];
   from.files = from.files.filter(f => f !== file);
   target.files.push(file);
-  dropEmpty();
+  parts = parts.filter(p => p.files.length);
   draw();
   ($("parts").querySelector(`[data-file="${allFiles().indexOf(file)}"] select`) || $("file")).focus();
 }
@@ -102,9 +85,9 @@ function box(text, control, optional) {
 }
 
 function partCard(part, i) {
-  const many = parts.length > 1, title = `Part ${i + 1}`, card = make("div", { className: "part" });
+  const title = `Part ${i + 1}`, card = make("div", { className: "part" }), list = make("div");
   card.setAttribute("role", "group"); card.setAttribute("aria-label", title);
-  if (many) card.append(make("h3", {}, title));
+  card.append(make("h3", {}, title), list);
   for (const file of part.files) {
     const row = make("div", { className: "file" }, make("p", {}, make("b", {}, file.name), " ", make("span", {}, sizeText(file.size))));
     row.dataset.file = allFiles().indexOf(file);
@@ -117,49 +100,49 @@ function partCard(part, i) {
     const remove = make("button", { type: "button", onclick: () => removeFile(file) }, "Remove");
     remove.setAttribute("aria-label", `Remove ${file.name}`);
     row.append(remove);
-    card.append(row);
+    list.append(row);
   }
-  if (!many) return card;
-  const fields = make("div", { className: "two" });
+  const fields = make("div", { className: "wants" });
   if (proto) {
     const process = make("select", {}, new Option("Same as chosen above", ""), ...[...form.querySelectorAll("input[name=process]")].map(r => new Option(r.parentNode.querySelector("b").textContent, r.value)));
     const material = make("select", { onchange: () => { part.material = material.value; } });
     process.value = part.process;
     process.onchange = () => { part.process = process.value; part.material = fillMaterials(material, part.process || mainProcess(), part.material); };
     part.material = fillMaterials(material, part.process || mainProcess(), part.material);
-    fields.append(box("Process", process), box("Material", material));
-    if (isStl(part.files[0])) {
-      const units = $("units").cloneNode(true); units.removeAttribute("name");
-      units.value = part.units; units.onchange = () => { part.units = units.value; };
-      fields.append(box("Units in the STL file", units));
-    }
+    if (parts.length > 1 || part.process) fields.append(box("Process", process));
+    fields.append(box("Material", material));
   }
-  const quantity = make("input", { maxLength: 40, value: part.quantity, placeholder: $("quantity").placeholder, oninput: () => { part.quantity = quantity.value; } });
+  const quantity = make("input", { maxLength: 40, value: part.quantity, placeholder: `For example ${proto ? 5 : 500}`, oninput: () => { part.quantity = quantity.value; } });
   fields.append(box("Quantity", quantity, true));
+  if (proto && isStl(part.files[0])) {
+    const units = make("select", {}, new Option("Millimetres", "mm"), new Option("Centimetres", "cm"), new Option("Inches", "inch"));
+    units.value = part.units; units.onchange = () => { part.units = units.value; };
+    fields.append(box("Units in the STL file", units), make("p", { className: "help" }, "STL files do not store their units, and the wrong unit makes every measurement wrong."));
+  }
   card.append(fields);
   return card;
 }
 
+/** Shows the parts, and below them one empty box for the next file. */
 function draw() {
-  const files = allFiles(), many = parts.length > 1, dt = new DataTransfer();
+  const files = allFiles(), left = MAX_FILES - files.length, dt = new DataTransfer();
   files.forEach(f => dt.items.add(f));
   $("file").files = dt.files;   // the file box always holds the whole list
-  $("parts").hidden = !files.length;
   $("parts").replaceChildren(...parts.map(partCard));
-  if (files.length) $("parts").prepend(make("p", { className: "help" }, `${files.length} of ${MAX_FILES} files, ${sizeText(totalSize(files))} of ${MAX_MB} MB.` +
-    (files.length < 2 ? " Choose again to add more." : proto ? " Each file is one part." : " Keep files of the same part together, such as its drawing and its 3D model.")));
-  document.querySelectorAll(".one").forEach(e => { e.hidden = many; });
-  if (proto) $("unitBox").hidden = many || !files.some(isStl);
+  $("slot").hidden = !left;
+  $("slotTitle").textContent = `File ${files.length + 1}`;
+  $("slotBtn").textContent = files.length ? "Add another file" : "Choose a file";
+  $("slotBtn").classList.toggle("p", !files.length);
+  $("slotNote").textContent = files.length ? `Optional. ${left} more possible, ${sizeText(totalSize(files))} of ${MAX_MB} MB used.` : "or drop it here";
 }
 
-if (proto) fillMaterials($("material"), mainProcess());   // the browser may restore a choice on reload
-addFiles($("file").files);
+form.classList.add(form.dataset.kind);
+addFiles([...$("file").files]);   // the browser may restore a choice on reload
+$("file").addEventListener("dragover", () => $("slot").classList.add("over"));
+for (const end of ["dragleave", "drop"]) $("file").addEventListener(end, () => $("slot").classList.remove("over"));
 form.addEventListener("change", e => {
   if (e.target === $("file")) addFiles([...$("file").files]);
-  if (e.target.name === "process") {
-    fillMaterials($("material"), e.target.value, $("material").value);
-    if (parts.length > 1) draw();
-  }
+  if (e.target.name === "process") draw();   // the materials follow the process
   if (e.target.name !== "area") return;
   const near = e.target.value === "near";
   $("cityBox").hidden = !near;
@@ -196,10 +179,10 @@ async function sha256(file) {
 
 async function request(files) {
   const fields = { ...Object.fromEntries(new FormData(form)), action: "start", kind: form.dataset.kind };
-  if (files.length === 1) return { ...fields, units: files.some(isStl) ? fields.units : "", file_name: files[0].name, size: files[0].size, sha256: await sha256(files[0]) };
+  if (files.length === 1) return { ...fields, quantity: parts[0].quantity, ...(proto && { material: parts[0].material, units: isStl(files[0]) ? parts[0].units : "" }), file_name: files[0].name, size: files[0].size, sha256: await sha256(files[0]) };
   const list = [];
   for (const f of files) list.push({ name: f.name, size: f.size, sha256: await sha256(f) });
-  return { ...fields, files: list, parts: parts.map(p => ({ files: p.files.map(f => files.indexOf(f)), quantity: parts.length > 1 ? p.quantity : fields.quantity,
+  return { ...fields, files: list, parts: parts.map(p => ({ files: p.files.map(f => files.indexOf(f)), quantity: p.quantity,
     ...(proto && { process: p.process || fields.process, material: p.material, units: isStl(p.files[0]) ? p.units : "" }) })) };
 }
 
