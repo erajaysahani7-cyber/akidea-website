@@ -42,19 +42,19 @@
   <div class="tabs"><div class="w"><div class="links"><a href="./#services">Services</a><a href="3d-printing-surat.html">3D printing</a><a href="dfm-review.html">DFM review</a><a href="vendor-finder.html">Find a vendor</a><a href="3d-prototype.html" aria-current=page>3D prototype</a><a href="./#engage">How we work</a><a href="./#experience">Experience</a><a href="./#contact">Contact</a></div></div></div>
 </nav>
 <main>
-<div id="ask">
-<div><h1>Get your 3D prototype made</h1>
-<p class="lead">Upload your 3D models, up to 10 at a time, and choose how the prototypes should be made. We review each part for its process, then ask vendors in India for quotations. The service is free.</p>
+<div id="ask" class="stack">
+<div class="intro"><h1>Get your 3D prototype made</h1>
+<div><p class="lead">Upload your 3D models, up to 10 at a time, and choose how the prototypes should be made. We review each part for its process, then ask vendors in India for quotations. The service is free.</p>
+<p>Have a 2D drawing for production instead? <a href="vendor-finder.html">Find a vendor for your drawing</a>.</p></div></div>
 <ol class="steps">
   <li>We check each part for the process you chose. An engineer approves the report before it is emailed to you. Every part gets its own report.</li>
   <li>If something needed for a quotation is missing, we email you questions.</li>
   <li>We find vendors for your parts and send each vendor only the parts it can make. We take the first three quotations we receive for each part.</li>
 </ol>
-<p>Have a 2D drawing for production instead? <a href="vendor-finder.html">Find a vendor for your drawing</a>.</p></div>
 <form id="form" data-kind="prototype">
   <div class="nda"><h2>Do your parts need an NDA?</h2><p>If they do, please do not upload them here. We send files to vendors without an NDA.</p></div>
   <fieldset><legend>How should the prototype be made?</legend>
-    <div class="cards pick">
+    <div class="cards pick four">
       <label><input type="radio" name="process" value="fdm" required> <span><b>FDM 3D printing</b> Low cost, tough plastic</span></label>
       <label><input type="radio" name="process" value="sla"> <span><b>SLA 3D printing</b> Fine detail, smooth resin</span></label>
       <label><input type="radio" name="process" value="sls"> <span><b>SLS 3D printing</b> Strong nylon, complex shapes</span></label>
@@ -64,35 +64,29 @@
       <label><input type="radio" name="process" value="vacuum"> <span><b>Vacuum casting</b> About 10 to 20 molded-look copies</span></label>
     </div>
   </fieldset>
-  <fieldset><label class="t" for="file">3D models</label>
-    <input id="file" type="file" multiple accept=".step,.stp,.stl" required aria-describedby="fileHelp">
+  <fieldset><legend>3D models</legend>
     <p class="help" id="fileHelp">STEP or STL, one part per file. Up to 10 files and 15 MB in total. STEP gives a more detailed review.</p>
+    <div id="parts"></div>
+    <div class="slot" id="slot"><b id="slotTitle">File 1</b><span class="btn p" id="slotBtn">Choose a file</span><span id="slotNote">or drop it here</span>
+      <input id="file" type="file" multiple accept=".step,.stp,.stl" required aria-labelledby="slotTitle slotBtn" aria-describedby="fileHelp fileMsg"></div>
     <p class="help bad" id="fileMsg" role="status"></p>
-    <div id="parts" hidden></div>
   </fieldset>
-  <fieldset id="unitBox" hidden><label class="t" for="units">Units used in the STL file</label>
-    <select id="units" name="units"><option value="mm">Millimetres</option><option value="cm">Centimetres</option><option value="inch">Inches</option></select>
-    <p class="help">STL files do not store their units, and the wrong unit makes every measurement wrong.</p>
-  </fieldset>
-  <fieldset class="two one">
-    <div><label class="t" for="material">Material</label><select id="material" name="material"></select></div>
-    <div><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 5"></div>
-  </fieldset>
-  <fieldset><legend>Where should the vendor be?</legend>
-    <div class="cards two-up">
-      <label><input type="radio" name="area" value="anywhere" required> Anywhere in India</label>
-      <label><input type="radio" name="area" value="near"> Near me</label>
-    </div>
-  </fieldset>
-  <fieldset id="cityBox" hidden><label class="t" for="city">Your city and PIN code</label>
-    <input id="city" name="city" maxlength="100" autocomplete="off" placeholder="For example Surat 395006" disabled required>
-  </fieldset>
-  <fieldset class="two">
-    <div><label class="t" for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
-    <div><label class="t" for="email">Email for the report and questions</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
-  </fieldset>
-  <fieldset><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></fieldset>
-  <fieldset><label class="t" for="notes">What will the prototypes be used for? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example a fit check, a load test or a display model. Add the finish, the color and the date you need them.</p></fieldset>
+  <div class="cols"><div>
+    <fieldset><legend>Where should the vendor be?</legend>
+      <div class="cards two-up">
+        <label><input type="radio" name="area" value="anywhere" required> Anywhere in India</label>
+        <label><input type="radio" name="area" value="near"> Near me</label>
+      </div>
+    </fieldset>
+    <fieldset id="cityBox" hidden><label class="t" for="city">Your city and PIN code</label>
+      <input id="city" name="city" maxlength="100" autocomplete="off" placeholder="For example Surat 395006" disabled required>
+    </fieldset>
+    <fieldset><label class="t" for="notes">What will the prototypes be used for? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example a fit check, a load test or a display model. Add the finish, the color and the date you need them.</p></fieldset>
+  </div><div>
+    <fieldset><label class="t" for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></fieldset>
+    <fieldset><label class="t" for="email">Email for the report and questions</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></fieldset>
+    <fieldset><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></fieldset>
+  </div></div>
   <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
   <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>These parts do not need an NDA and I may share them. Akidea.in may store the files, use software tools, including AI, to review them, and send them to vendors for quotations.</span></label>
   <button id="go" class="btn p">Send my files</button>
