@@ -44,17 +44,19 @@
 <main>
 <div id="ask">
 <div><h1>Find a vendor for your part</h1>
-<p class="lead">Upload your drawing. We look for vendors in India who can make the part and ask them for quotations. The service is free.</p>
+<p class="lead">Upload your drawings, up to 10 files at a time. We look for vendors in India who can make your parts and ask them for quotations. The service is free.</p>
 <ol class="steps">
-  <li>We read your drawing. If something needed for a quotation is missing, we email you questions, usually within half an hour.</li>
-  <li>We send the drawing to vendors that match the part.</li>
-  <li>We take the first three quotations we receive.</li>
+  <li>We read your drawings. If something needed for a quotation is missing, we email you questions, usually within half an hour.</li>
+  <li>We find vendors for your parts. Each vendor gets only the drawings of the parts it can make.</li>
+  <li>We take the first three quotations we receive for each part.</li>
 </ol></div>
-<form id="form">
-  <div class="nda"><h2>Does your drawing need an NDA?</h2><p>If it does, please do not upload it here. We send drawings to vendors without an NDA.</p></div>
-  <fieldset><label class="t" for="file">Drawing or CAD file</label>
-    <input id="file" type="file" accept=".pdf,.dxf,.jpg,.jpeg,.png,.step,.stp,.stl" required aria-describedby="fileHelp">
-    <p class="help" id="fileHelp">PDF, DXF, JPG, PNG, STEP or STL, up to 10 MB, one part per file. A PDF with dimensions works best.</p>
+<form id="form" data-kind="vendor">
+  <div class="nda"><h2>Do your drawings need an NDA?</h2><p>If they do, please do not upload them here. We send drawings to vendors without an NDA.</p></div>
+  <fieldset><label class="t" for="file">Drawings or CAD files</label>
+    <input id="file" type="file" multiple accept=".pdf,.dxf,.jpg,.jpeg,.png,.step,.stp,.stl" required aria-describedby="fileHelp">
+    <p class="help" id="fileHelp">PDF, DXF, JPG, PNG, STEP or STL. Up to 10 files and 15 MB in total. A PDF with dimensions works best.</p>
+    <p class="help bad" id="fileMsg" role="status"></p>
+    <div id="parts" hidden></div>
   </fieldset>
   <fieldset><legend>Where should the vendor be?</legend>
     <div class="cards two-up">
@@ -71,17 +73,17 @@
   </fieldset>
   <fieldset class="two">
     <div><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
-    <div><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 500"></div>
+    <div class="one"><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 500"></div>
   </fieldset>
-  <fieldset><label class="t" for="notes">Anything the drawing does not show? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example material, finish or the date you need the parts.</p></fieldset>
+  <fieldset><label class="t" for="notes">Anything the drawings do not show? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example material, finish or the date you need the parts.</p></fieldset>
   <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
-  <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>This drawing does not need an NDA and I may share it. Akidea.in may store it, use software tools, including AI, to read it, and send it to vendors for quotations.</span></label>
-  <button id="go" class="btn p">Send my drawing</button>
+  <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>These files do not need an NDA and I may share them. Akidea.in may store them, use software tools, including AI, to read them, and send them to vendors for quotations.</span></label>
+  <button id="go" class="btn p">Send my files</button>
   <progress id="bar" max="1" value="0" hidden aria-label="Upload progress"></progress>
   <p id="msg" role="status"></p>
 </form>
 </div>
-<div id="done" hidden tabindex="-1"><h1>We have your drawing</h1>
+<div id="done" hidden tabindex="-1"><h1>We have <span id="got">your drawing</span></h1>
 <p>If we need more details, we will email questions to <b id="to"></b>, usually within half an hour. Please check your spam folder too.</p><p>Your reference is <b id="ref"></b>.</p></div>
 </main>
 <a class="wa-fab" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"></a>
@@ -93,6 +95,6 @@
   </div>
 </footer>
 <script src="site.js"></script>
-<script src="vendor.js"></script>
+<script src="upload.js"></script>
 </body>
 </html>
