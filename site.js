@@ -61,6 +61,12 @@ for(const s of document.querySelectorAll('.ruler')){
  s.setAttribute('viewBox','0 0 1440 34');s.setAttribute('preserveAspectRatio','none');
  s.innerHTML=path(`M${a*10} 0H${b*10}V34H${a*10}Z`,'t2')+path(seq(145,i=>i>=a&&i<=b?'':`M${i*10} 34v${i%12?-5:-11}`).join(''),'q')+path(seq(b-a+1,i=>`M${(a+i)*10} 34V0`).join(''),'b');
 }
+/* On the homepage, mark the tab of the section in view */
+const spots=[...document.querySelectorAll('.tabs a[href^="#"]')].map(a=>[a,$(a.hash.slice(1))]).filter(s=>s[1]);
+if(spots.length){
+ const mark=()=>{for(const [a,s] of spots){const r=s.getBoundingClientRect();r.top<innerHeight*.4&&r.bottom>innerHeight*.4?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}};
+ let due;addEventListener('scroll',()=>{due??=requestAnimationFrame(()=>{due=null;mark()})},{passive:true});mark();
+}
 $('menu').addEventListener('click',e=>{if(e.target.closest('a'))$('menu').open=false});
 $('yr').textContent=new Date().getFullYear();
 }
