@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a Manufacturing Vendor in India for Your Drawing | Akidea</title>
+<meta name="description" content="Upload a drawing or CAD file and we ask matching manufacturing vendors in India for quotations, near you or anywhere in the country. Free service.">
+<link rel="canonical" href="https://akidea.in/vendor-finder.html">
+<meta property="og:title" content="Find a Manufacturing Vendor in India for Your Drawing | Akidea">
+<meta property="og:description" content="Upload a drawing or CAD file and we ask matching manufacturing vendors in India for quotations, near you or anywhere in the country. Free service.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akidea.in/vendor-finder.html">
+<meta property="og:site_name" content="Akidea Engineering Solutions">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://akidea.in/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Line drawing of a motor taken apart, in pastel colours">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fffdfa">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+<link rel="apple-touch-icon" href="logo.jpg">
+<link rel="preload" href="fonts/advent-pro-200.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="dfm.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akidea.in/"},{"@type":"ListItem","position":2,"name":"Find a vendor","item":"https://akidea.in/vendor-finder.html"}]}
+</script>
+</head>
+<body id="top">
+<nav aria-label="Main">
+  <div class="w">
+    <a class="logo" href="./" aria-label="Akidea Engineering Solutions home"><img src="logo.jpg" alt="" width="38" height="38"><span>akidea.engineering.solutions</span></a>
+    <div class="links"><a href="./#services">Services</a><a href="3d-printing-surat.html">3D printing</a><a href="dfm-review.html">DFM review</a><a href="vendor-finder.html" aria-current=page>Find a vendor</a><a href="./#engage">How we work</a><a href="./#experience">Experience</a><a href="./#contact">Contact</a></div>
+    <a class="wa" href="https://wa.me/919586712288?text=Hi%20Ajay%2C%20I%20found%20Akidea%20Engineering%20Solutions%20and%20would%20like%20to%20discuss%20a%20hardware%20project." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <details id="menu"><summary>Menu</summary><div class="links"><a href="./#services">Services</a><a href="3d-printing-surat.html">3D printing</a><a href="dfm-review.html">DFM review</a><a href="vendor-finder.html" aria-current=page>Find a vendor</a><a href="./#engage">How we work</a><a href="./#experience">Experience</a><a href="./#contact">Contact</a></div></details>
+  </div>
+</nav>
+<main>
+<div id="ask">
+<div><h1>Find a vendor for your part</h1>
+<p class="lead">Upload your drawing. We look for vendors in India who can make the part and ask them for quotations. The service is free.</p>
+<ol class="steps">
+  <li>We read your drawing. If something needed for a quotation is missing, we email you questions, usually within half an hour.</li>
+  <li>We send the drawing to vendors that match the part.</li>
+  <li>We take the first three quotations we receive.</li>
+</ol></div>
+<form id="form">
+  <div class="nda"><h2>Does your drawing need an NDA?</h2><p>If it does, please do not upload it here. We send drawings to vendors without an NDA.</p></div>
+  <fieldset><label class="t" for="file">Drawing or CAD file</label>
+    <input id="file" type="file" accept=".pdf,.dxf,.jpg,.jpeg,.png,.step,.stp,.stl" required aria-describedby="fileHelp">
+    <p class="help" id="fileHelp">PDF, DXF, JPG, PNG, STEP or STL, up to 10 MB, one part per file. A PDF with dimensions works best.</p>
+  </fieldset>
+  <fieldset><legend>Where should the vendor be?</legend>
+    <div class="cards two-up">
+      <label><input type="radio" name="area" value="anywhere" required> Anywhere in India</label>
+      <label><input type="radio" name="area" value="near"> Near me</label>
+    </div>
+  </fieldset>
+  <fieldset id="cityBox" hidden><label class="t" for="city">Your city and PIN code</label>
+    <input id="city" name="city" maxlength="100" autocomplete="off" placeholder="For example Surat 395006" disabled required>
+  </fieldset>
+  <fieldset class="two">
+    <div><label class="t" for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
+    <div><label class="t" for="email">Email for our questions</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+  </fieldset>
+  <fieldset class="two">
+    <div><label class="t" for="phone">Phone or WhatsApp <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+    <div><label class="t" for="quantity">Quantity <span class="opt">(optional)</span></label><input id="quantity" name="quantity" maxlength="40" placeholder="For example 500"></div>
+  </fieldset>
+  <fieldset><label class="t" for="notes">Anything the drawing does not show? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1500" aria-describedby="notesHelp"></textarea><p class="help" id="notesHelp">For example material, finish or the date you need the parts.</p></fieldset>
+  <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label class="check"><input type="checkbox" name="no_nda" value="yes" required> <span>This drawing does not need an NDA and I may share it. Akidea.in may store it, use software tools, including AI, to read it, and send it to vendors for quotations.</span></label>
+  <button id="go" class="btn p">Send my drawing</button>
+  <progress id="bar" max="1" value="0" hidden aria-label="Upload progress"></progress>
+  <p id="msg" role="status"></p>
+</form>
+</div>
+<div id="done" hidden tabindex="-1"><h1>We have your drawing</h1>
+<p>If we need more details, we will email questions to <b id="to"></b>, usually within half an hour. Please check your spam folder too.</p><p>Your reference is <b id="ref"></b>.</p></div>
+</main>
+<footer class="sky">
+  <div class="w">
+    <div class="svcs"><a href="fractional-engineering-leadership.html">Fractional engineering leadership</a><a href="electromechanical-product-design.html">Electromechanical product design and NPI</a><a href="electronics-enclosure-design.html">Electronics enclosure design</a><a href="dfm-tooling-audit.html">DFM, DFA and tooling audits</a><a href="plastic-sheet-metal-casting-design.html">Plastic, sheet metal and casting design</a><a href="vave-cost-reduction.html">VAVE and cost reduction</a><a href="3d-printing-surat.html">3D printing in Surat</a></div>
+    <span>© <span id="yr">2026</span> Akidea Engineering Solutions · Surat, India</span>
+    <span class="f"><a href="https://www.linkedin.com/in/ajaysahanileadsme" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://instagram.com/akidea.engineering" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:buildyouridea@akidea.in">Email</a></span>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script src="vendor.js"></script>
+</body>
+</html>

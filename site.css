@@ -48,7 +48,7 @@ nav summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-it
 nav summary::-webkit-details-marker{display:none}
 nav details .links{position:absolute;left:0;right:0;top:100%;display:grid;gap:0;background:var(--paper);border-block:var(--hair) solid var(--rule);font-size:20px}
 nav details .links a{padding:13px clamp(18px,3.6vw,48px);border-top:var(--hair) solid var(--rule)}
-@media(max-width:1000px){nav .w>.links{display:none}nav details{display:block}}
+@media(max-width:1180px){nav .w>.links{display:none}nav details{display:block}}
 @media(max-width:560px){.logo{font-size:19px;gap:7px}.logo img{width:32px;height:32px}nav .w{gap:16px}nav .w>.wa{display:none}}
 
 section{padding:clamp(72px,9vw,140px) 0}
